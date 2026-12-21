@@ -89,18 +89,74 @@ def compute_all():
         "P_C6_C7_given_C4_pct": round(100 * inter("C4", "C6", "C7") / c4_n, 1),
     }
 
-    # Validate 111-paper stratified full-text audit + Stratum A zero-event upper bounds
+    # Validate 111-paper stratified full-text audit, per-stratum confusion matrix, and C3a/C3b breakdown
     with (DATA / "fulltext_validation_111.csv").open("r", encoding="utf-8") as f:
         ft_rows = list(csv.DictReader(f))
     strata_counts = {s: sum(1 for r in ft_rows if r["stratum"] == s) for s in ("A", "B", "C", "D_corpus")}
     stratum_a_zero_pu = {}
+    confusion_by_stratum = {}
     for c in CODES:
         neg_a = [r for r in ft_rows if r["stratum"] == "A" and int(r[f"ab_{c}"]) == 0]
         hid_a = sum(int(r[f"ft_{c}"]) == 1 for r in neg_a)
         if hid_a == 0 and len(neg_a) > 0:
             stratum_a_zero_pu[c] = {"n_neg": len(neg_a), "p_upper_95_pct": round(100 * (1 - 0.05 ** (1 / len(neg_a))), 1)}
+        confusion_by_stratum[c] = {}
+        tot_tp = tot_fp = tot_fn = tot_tn = 0
+        for s in ("A", "B", "C", "D_corpus"):
+            sr = [r for r in ft_rows if r["stratum"] == s]
+            tp = sum(1 for r in sr if int(r[f"ab_{c}"]) == 1 and int(r[f"ft_{c}"]) == 1)
+            fp = sum(1 for r in sr if int(r[f"ab_{c}"]) == 1 and int(r[f"ft_{c}"]) == 0)
+            fn = sum(1 for r in sr if int(r[f"ab_{c}"]) == 0 and int(r[f"ft_{c}"]) == 1)
+            tn = sum(1 for r in sr if int(r[f"ab_{c}"]) == 0 and int(r[f"ft_{c}"]) == 0)
+            confusion_by_stratum[c][s] = {"TP": tp, "FP": fp, "FN": fn, "TN": tn}
+            tot_tp += tp; tot_fp += fp; tot_fn += fn; tot_tn += tn
+        confusion_by_stratum[c]["ALL_111"] = {"TP": tot_tp, "FP": tot_fp, "FN": tot_fn, "TN": tot_tn}
 
-    ft_summary = {"n_total": len(ft_rows), "strata": strata_counts, "stratum_a_zero_pu_95": stratum_a_zero_pu}
+    # Rare-positive accessibility coverage across Strata A & B (C3, C4, C8, C11)
+    ids_111 = {r["openalex_id"] for r in ft_rows}
+    rare_codes = ("C3", "C4", "C8", "C11")
+    rare_access = {}
+    for c in rare_codes:
+        pos_ids = [r["openalex_id"] for r in rows if int(r[c]) == 1]
+        aud_ids = [x for x in pos_ids if x in ids_111]
+        rare_access[c] = {"audited": len(aud_ids), "total_688": len(pos_ids)}
+    union_pos = [r["openalex_id"] for r in rows if any(int(r[c]) == 1 for c in rare_codes)]
+    rare_access["union_C3_C4_C8_C11"] = {
+        "audited": sum(1 for x in union_pos if x in ids_111),
+        "total_688": len(union_pos),
+    }
+
+    # Full-text C3a (direct calibration/coverage) vs C3b (proper score / ranking proxy)
+    c3a_ids = {"V137", "V144", "E028"}  # isotonic+PICP, isotonic+ECE, PICP/PINMW/CWC
+    c3b_ids = {"V084", "V069", "E035"}  # confidence sparsification, CRPS, KL divergence
+    ft_c3_rows = [r for r in ft_rows if int(r["ft_C3"]) == 1]
+    c3_sub = {
+        "c3a_direct_calibration": {
+            "total": sum(1 for r in ft_c3_rows if r["sample_id"] in c3a_ids),
+            "ab_pos": sum(1 for r in ft_c3_rows if r["sample_id"] in c3a_ids and int(r["ab_C3"]) == 1),
+            "hidden": sum(1 for r in ft_c3_rows if r["sample_id"] in c3a_ids and int(r["ab_C3"]) == 0),
+            "sample_ids": sorted(r["sample_id"] for r in ft_c3_rows if r["sample_id"] in c3a_ids),
+        },
+        "c3b_proper_score_or_ranking": {
+            "total": sum(1 for r in ft_c3_rows if r["sample_id"] in c3b_ids),
+            "ab_pos": sum(1 for r in ft_c3_rows if r["sample_id"] in c3b_ids and int(r["ab_C3"]) == 1),
+            "hidden": sum(1 for r in ft_c3_rows if r["sample_id"] in c3b_ids and int(r["ab_C3"]) == 0),
+            "sample_ids": sorted(r["sample_id"] for r in ft_c3_rows if r["sample_id"] in c3b_ids),
+        },
+        "hidden_c3a_in_12_modeling_c2_pdfs": sum(
+            1 for r in ft_rows
+            if r["theme"] in MODEL_THEMES and int(r["ab_C2"]) == 1 and int(r["ab_C3"]) == 0 and r["sample_id"] in c3a_ids
+        ),
+    }
+
+    ft_summary = {
+        "n_total": len(ft_rows),
+        "strata": strata_counts,
+        "stratum_a_zero_pu_95": stratum_a_zero_pu,
+        "rare_positive_accessibility": rare_access,
+        "c3_subclassification": c3_sub,
+        "fulltext_confusion_by_stratum": confusion_by_stratum,
+    }
 
     metrics = {
         "n_original": n_orig,

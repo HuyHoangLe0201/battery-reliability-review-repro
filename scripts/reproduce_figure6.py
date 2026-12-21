@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.optimize import brentq, minimize
 from scipy.special import gamma as gfn
-from scipy.stats import gamma as gamma_dist, linregress, mannwhitneyu, norm, spearmanr, ttest_ind
+from scipy.stats import beta as beta_dist, gamma as gamma_dist, linregress, mannwhitneyu, norm, spearmanr, ttest_ind
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -134,6 +134,64 @@ def run_pack_policy(beta_yr, eta_yr, m_val, retire=False, replace=False, d=1.0,
     return t, 1.0 - (1.0 - cum) ** n_cells
 
 
+def fit_lognormal_mle(fail, cens):
+    lf_data, lc_data = np.log(fail), np.log(cens)
+    def nll(th):
+        mu, s = th[0], np.exp(th[1])
+        lf = -np.log(fail) - np.log(s) + norm.logpdf((lf_data - mu) / s)
+        lc = norm.logsf((lc_data - mu) / s) if len(cens) else 0.0
+        return -(np.sum(lf) + np.sum(lc))
+    res = minimize(nll, [np.mean(lf_data), np.log(np.std(lf_data))], method="Nelder-Mead",
+                   options={"xatol": 1e-10, "fatol": 1e-10})
+    return float(res.x[0]), float(np.exp(res.x[1]))
+
+
+def profile_lognormal_b10_lo95(fail, cens, mu_hat, s_hat):
+    lf_data, lc_data = np.log(fail), np.log(cens)
+    z10 = norm.ppf(0.10)
+    def nll_b10(b10, log_s):
+        s = np.exp(log_s)
+        mu = np.log(b10) - z10 * s
+        lf = -np.log(fail) - np.log(s) + norm.logpdf((lf_data - mu) / s)
+        lc = norm.logsf((lc_data - mu) / s) if len(cens) else 0.0
+        return -(np.sum(lf) + np.sum(lc))
+    b10_hat = float(np.exp(mu_hat + z10 * s_hat))
+    nll_min = nll_b10(b10_hat, np.log(s_hat))
+    crit = 0.5 * (norm.ppf(0.95) ** 2)
+    def diff(x):
+        opt = minimize(lambda ls: nll_b10(x, ls[0]), [np.log(s_hat)], method="Nelder-Mead")
+        return opt.fun - nll_min - crit
+    return b10_hat, float(brentq(diff, 150.0, b10_hat - 0.5))
+
+
+def fit_normal_mle(fail, cens):
+    def nll(th):
+        mu, s = th[0], np.exp(th[1])
+        lf = -np.log(s) + norm.logpdf((fail - mu) / s)
+        lc = norm.logsf((cens - mu) / s) if len(cens) else 0.0
+        return -(np.sum(lf) + np.sum(lc))
+    res = minimize(nll, [np.mean(fail), np.log(np.std(fail))], method="Nelder-Mead",
+                   options={"xatol": 1e-10, "fatol": 1e-10})
+    return float(res.x[0]), float(np.exp(res.x[1]))
+
+
+def profile_normal_b10_lo95(fail, cens, mu_hat, s_hat):
+    z10 = norm.ppf(0.10)
+    def nll_b10(b10, log_s):
+        s = np.exp(log_s)
+        mu = b10 - z10 * s
+        lf = -np.log(s) + norm.logpdf((fail - mu) / s)
+        lc = norm.logsf((cens - mu) / s) if len(cens) else 0.0
+        return -(np.sum(lf) + np.sum(lc))
+    b10_hat = float(mu_hat + z10 * s_hat)
+    nll_min = nll_b10(b10_hat, np.log(s_hat))
+    crit = 0.5 * (norm.ppf(0.95) ** 2)
+    def diff(x):
+        opt = minimize(lambda ls: nll_b10(x, ls[0]), [np.log(s_hat)], method="Nelder-Mead")
+        return opt.fun - nll_min - crit
+    return b10_hat, float(brentq(diff, 150.0, b10_hat - 0.5))
+
+
 def compute_all():
     fail, cens = load_harris()
     b_hat, e_hat = fit_weibull_mle(fail, cens)
@@ -142,6 +200,41 @@ def compute_all():
     eta_yr = e_hat / EFC_PER_YEAR
     # Idealized independent first-cell proxy across 288 cells
     b10_first_cell = b10 * (288.0 ** (-1.0 / b_hat))
+
+    # Full 6-fit Harris qualification check (3 distributions x 2 censoring times: 593, 560)
+    harris_qual = {}
+    for ctime in (593.0, 560.0):
+        c_arr = np.full(len(cens), ctime)
+        wb, we = fit_weibull_mle(fail, c_arr)
+        wb_b10 = we * (-np.log(0.9)) ** (1.0 / wb)
+        wb_lo = profile_b10_lower_95(fail, c_arr, wb, we)
+        lmu, ls = fit_lognormal_mle(fail, c_arr)
+        ln_b10, ln_lo = profile_lognormal_b10_lo95(fail, c_arr, lmu, ls)
+        nmu, ns = fit_normal_mle(fail, c_arr)
+        nr_b10, nr_lo = profile_normal_b10_lo95(fail, c_arr, nmu, ns)
+        tag = f"cens_{int(ctime)}"
+        harris_qual[tag] = {
+            "weibull": {"b10": round(wb_b10, 3), "lo95": round(wb_lo, 3)},
+            "lognormal": {"b10": round(ln_b10, 3), "lo95": round(ln_lo, 3)},
+            "normal": {"b10": round(nr_b10, 3), "lo95": round(nr_lo, 3)},
+        }
+    all_b10 = [v["b10"] for d in harris_qual.values() for v in d.values()]
+    all_lo = [v["lo95"] for d in harris_qual.values() for v in d.values()]
+    n_surv_280 = int(np.sum(fail > 280.0) + np.sum(cens >= 280.0))
+    cp_lo95_280 = float(beta_dist.ppf(0.05, n_surv_280, len(fail) + len(cens) - n_surv_280 + 1))
+    disagreement = {
+        "fits": harris_qual,
+        "min_b10_point": round(min(all_b10), 3),
+        "max_lower_95_bound": round(max(all_lo), 3),
+        "integer_horizon_min": int(np.floor(max(all_lo)) + 1),
+        "integer_horizon_max": int(np.floor(min(all_b10))),
+        "nonparametric_280": {
+            "survivors": n_surv_280,
+            "total": int(len(fail) + len(cens)),
+            "observed_survival_pct": round(100.0 * n_surv_280 / (len(fail) + len(cens)), 2),
+            "clopper_pearson_1sided_lo95_pct": round(100.0 * cp_lo95_280, 2),
+        },
+    }
 
     arc = load_arc()
     sei = [r["dt2"] for r in arc if r["tier"] == 0]
@@ -180,6 +273,7 @@ def compute_all():
         "harris_eta_cycles": round(e_hat, 1),
         "harris_b10_cycles": round(b10, 1),
         "harris_b10_lower95_1sided": round(b10_lo95, 1),
+        "harris_qualification_6fits": disagreement,
         "first_cell_288_b10_cycles": round(b10_first_cell, 1),
         "arc_sei_mean_C": round(float(np.mean(sei)), 2),
         "arc_plat_mean_C": round(float(np.mean(plat)), 2),

@@ -63,3 +63,10 @@ One CSV per batch, UTF-8, with the header
 ## Reliability check
 
 A random sample of about 12% of the population is coded a second time by an independent coder who does not see the first codes. Agreement is reported per code as percentage agreement and Cohen's kappa.
+
+## Full-text audit note: C3a versus C3b (Pass 122)
+
+The frozen v1.0 abstract-coding rubric above defines `C3` broadly to cover any predictive-uncertainty evaluation (calibration, empirical coverage, or proper scoring rules such as CRPS and negative log-likelihood). During full-text validation of the 111 accessible PDFs, the six full-text-verified `C3` records are additionally distinguished into two sub-classes without altering the frozen abstract counts:
+
+- **C3a (direct calibration or coverage diagnostic):** compares predicted probabilities or nominal interval levels against observed outcomes (empirical coverage/PICP, reliability/calibration curves, ECE, or PIT). In `data/fulltext_validation_111.csv`, 3 records qualify: `V137` (Stratum B, Ab=1: isotonic regression + PICP), `V144` (Stratum B, Ab=1: isotonic regression + ECE + calibration plot), and `E028` (Stratum D, Ab=0: PICP, PINMW, and CWC).
+- **C3b (proper predictive score or uncertainty-ranking proxy without direct coverage checks):** evaluates predictive uncertainty using a composite scoring rule, distributional divergence, or error-ranking proxy alone. In `data/fulltext_validation_111.csv`, 3 records fall here: `V084` (Stratum A, Ab=1: confidence-based error sparsification), `V069` (Stratum C, Ab=0: CRPS and 95% interval widths), and `E035` (Stratum D, Ab=0: KL divergence between predicted and observed heat-output distributions).

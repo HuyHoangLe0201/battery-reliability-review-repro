@@ -81,14 +81,31 @@ def eval_partial_dependence(rho, sw=1.2, bp=2.2, bb=2.2, n_gh=60, h_mult=1.0):
     p_up = 0.0
     pb_num = 0.0
     ah_num = 0.0
+    t_wp = 0.0
+    t_wb = 0.0
+    t_pb = 0.0
+    t_wpb = 0.0
     for iz, (zv, wz) in enumerate(zip(z, w)):
         qp_v = sigmoid(a_p + bp * (rho * zv + s * z))
         qb_v = sigmoid(a_b + bb * (rho * zv + s * z))
-        pb_num += wz * W[iz] * float(np.dot(w, qb_v))
-        ah_num += wz * W[iz] * float(np.dot(w, qp_v)) * float(np.dot(w, qb_v))
+        eqp = float(np.dot(w, qp_v))
+        eqb = float(np.dot(w, qb_v))
+        d_w = W[iz] - 1.0
+        d_p = eqp - MU_P
+        d_b = eqb - MU_B
+        pb_num += wz * W[iz] * eqb
+        ah_num += wz * W[iz] * eqp * eqb
+        t_wp += wz * d_w * d_p / MU_P
+        t_wb += wz * d_w * d_b / MU_B
+        t_pb += wz * d_p * d_b / (MU_P * MU_B)
+        t_wpb += wz * d_w * d_p * d_b / (MU_P * MU_B)
         mat = 1.0 - np.exp(-c * W[iz] * np.outer(qp_v, qb_v))
         p_up += wz * float(w @ mat @ w)
-    return dict(rho=rho, p_up=p_up, a_risk=p_up / p0, a_h=ah_num / (MU_P * MU_B), p_bc_given_h=pb_num)
+    a_h = ah_num / (MU_P * MU_B)
+    third_order_share = (100.0 * t_wpb / (a_h - 1.0)) if abs(a_h - 1.0) > 1e-12 else 0.0
+    return dict(rho=rho, p_up=p_up, a_risk=p_up / p0, a_h=a_h, p_bc_given_h=pb_num,
+                decomp=dict(t_wp=t_wp, t_wb=t_wb, t_pb=t_pb, t_wpb=t_wpb, sum=a_h),
+                third_order_excess_share_pct=third_order_share)
 
 
 def compute_all():
@@ -118,6 +135,9 @@ def compute_all():
             "a_risk": round(r60["a_risk"], 4),
             "a_h": round(r60["a_h"], 4),
             "p_bc_given_h_pct": round(100 * r60["p_bc_given_h"], 2),
+            "q_b_init_pct": round(100 * r60["p_bc_given_h"], 2),
+            "decomp": {k: round(v, 4) for k, v in r60["decomp"].items()},
+            "third_order_excess_share_pct": round(r60["third_order_excess_share_pct"], 2) if rho > 0 else None,
         })
     r20x = eval_partial_dependence(1.0, n_gh=60, h_mult=20.0)
     peak_d = eval_models(1.2, 2.2, 2.2)["decomp"]
@@ -164,7 +184,7 @@ def compute_all():
     rhos = [r["rho"] for r in pd_table]
     axes[1, 1].plot(rhos, [r["a_risk"] for r in pd_table], "o-", color="#c8651b", label="A_risk (left)")
     axr = axes[1, 1].twinx()
-    axr.plot(rhos, [r["p_bc_given_h_pct"] for r in pd_table], "s--", color="#2b6cb0", label="P(B^c|H) % (right)")
+    axr.plot(rhos, [r["q_b_init_pct"] for r in pd_table], "s--", color="#2b6cb0", label="q_B,init % (right)")
     axes[1, 1].set_title("(d) Fixed-marginal partial dependence")
     axes[1, 1].set_xlabel("Shared-stress loading rho")
 

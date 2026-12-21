@@ -27,6 +27,13 @@ def test_figure6_and_arc_numbers():
     assert abs(m["risk15_retired_pct"] - 0.137) < 0.01
     assert abs(m["risk15_replaced_pct"] - 0.203) < 0.01
     assert abs(m["risk15_sev_pct"] - 4.41) < 0.05
+    hq = m["harris_qualification_6fits"]
+    assert abs(hq["min_b10_point"] - 311.013) < 0.2
+    assert abs(hq["max_lower_95_bound"] - 278.565) < 0.2
+    assert hq["integer_horizon_min"] == 279 and hq["integer_horizon_max"] == 311
+    np280 = hq["nonparametric_280"]
+    assert np280["survivors"] == 23 and np280["total"] == 24
+    assert abs(np280["clopper_pearson_1sided_lo95_pct"] - 81.71) < 0.1
 
 
 def test_figure12_coupled_pack_and_quadrature():
@@ -48,6 +55,11 @@ def test_figure12_coupled_pack_and_quadrature():
     assert abs(pd_map[1.0]["a_risk"] - 10.047) < 0.005
     assert abs(pd_map[0.5]["p_bc_given_h_pct"] - 28.45) < 0.1
     assert abs(pd_map[1.0]["p_bc_given_h_pct"] - 46.08) < 0.1
+    assert abs(pd_map[0.25]["third_order_excess_share_pct"] - 16.8) < 0.15
+    assert abs(pd_map[0.5]["third_order_excess_share_pct"] - 30.9) < 0.15
+    assert abs(pd_map[0.75]["third_order_excess_share_pct"] - 40.2) < 0.15
+    assert abs(pd_map[0.9]["third_order_excess_share_pct"] - 43.6) < 0.15
+    assert abs(pd_map[1.0]["third_order_excess_share_pct"] - 45.2) < 0.15
 
 
 def test_evidence_audit_and_fulltext_integrity():
@@ -79,6 +91,27 @@ def test_evidence_audit_and_fulltext_integrity():
     assert sum(1 for r in ft if r["stratum"] == "B") == 34
     assert sum(1 for r in ft if r["stratum"] == "C") == 4
     assert sum(1 for r in ft if r["stratum"] == "D_corpus") == 42
+    # Check rare-positive accessibility (37/47) & C3a/C3b sub-classification
+    ra = m["fulltext_validation"]["rare_positive_accessibility"]
+    assert ra["union_C3_C4_C8_C11"] == {"audited": 37, "total_688": 47}
+    assert ra["C3"] == {"audited": 3, "total_688": 3}
+    assert ra["C4"] == {"audited": 13, "total_688": 17}
+    assert ra["C8"] == {"audited": 13, "total_688": 14}
+    assert ra["C11"] == {"audited": 11, "total_688": 16}
+    c3s = m["fulltext_validation"]["c3_subclassification"]
+    assert c3s["c3a_direct_calibration"]["total"] == 3
+    assert c3s["c3b_proper_score_or_ranking"]["total"] == 3
+    assert c3s["hidden_c3a_in_12_modeling_c2_pdfs"] == 0
+    # Verify per-stratum confusion CSV sums to 111 per indicator and matches Stratum B hidden counts
+    with (ROOT / "data" / "fulltext_confusion_by_stratum.csv").open("r", encoding="utf-8") as f:
+        cf = list(csv.DictReader(f))
+    for i in range(1, 12):
+        ck = f"C{i}"
+        sub = [r for r in cf if r["code"] == ck and r["stratum"] != "ALL_111"]
+        assert len(sub) == 4
+        assert sum(int(r["TP"]) + int(r["FP"]) + int(r["FN"]) + int(r["TN"]) for r in sub) == 111
+    b_fn = {r["code"]: int(r["FN"]) for r in cf if r["stratum"] == "B"}
+    assert b_fn["C2"] == 1 and b_fn["C6"] == 1 and b_fn["C9"] == 4 and b_fn["C10"] == 1
     import json
     for r in ft:
         ev = json.loads(r["ft_evidence_json"])
