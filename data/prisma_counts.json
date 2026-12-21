@@ -1,0 +1,43 @@
+{
+  "identified_L1_unique": 3091,
+  "added_L2_backward": 52,
+  "added_L2b_known_items": 35,
+  "added_L3_forward": 127,
+  "total_unique": 3312,
+  "added_by_lookup_during_screening": 7,
+  "unmatched_decision_keys": 0,
+  "auto_excluded_by_title_rules": 545,
+  "auto_excluded_by_rule": {
+    "R2_materials_synthesis": 184,
+    "R4_cooling_design": 114,
+    "R1_other_chemistry": 93,
+    "R5_recycling_chem": 84,
+    "R3_soc_only": 70
+  },
+  "rescued_from_auto_exclusion": 5,
+  "rescued_by_rule": {
+    "R3_soc_only": 4,
+    "R2_materials_synthesis": 1
+  },
+  "title_abstract_screened": 2772,
+  "excluded_by_reason": {
+    "E5": 1095,
+    "E4": 417,
+    "E3": 380,
+    "E6": 379,
+    "E1": 280,
+    "E2": 201,
+    "E7": 99
+  },
+  "maybe_unresolved": 84,
+  "retracted_removed": 0,
+  "included_core": 160,
+  "included_support": 217,
+  "included_total": 377,
+  "evidence_basis_of_included": {
+    "abstract": 283,
+    "title_metadata": 76,
+    "s2_tldr": 13,
+    "oa_fulltext": 5
+  }
+}

@@ -1,0 +1,14 @@
+code,name,n,positives_coder1,positives_coder2,agreement,kappa
+X,off-topic,97,2,2,1.0,1.0
+R,review,97,12,13,0.99,0.954
+C1,uncertainty,97,30,31,0.99,0.976
+C2,probabilistic output,97,11,10,0.99,0.947
+C3,calibration,97,0,0,1.0,
+C4,reliability measure,97,2,3,0.99,0.795
+C5,field data,97,8,8,1.0,1.0
+C6,system level,97,17,17,0.959,0.857
+C7,decision,97,7,7,1.0,1.0
+C8,ageing and safety,97,2,2,1.0,1.0
+C9,variation or dependence,97,8,9,0.969,0.807
+C10,failure definition,97,3,2,0.99,0.795
+C11,barrier performance,97,1,1,1.0,1.0

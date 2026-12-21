@@ -1,0 +1,120 @@
+"""Standalone reproduction of 3-panel Figure 12 & Table A.3 (Part C).
+
+Implements 60-point (and 120-point convergence check) Gauss-Hermite quadrature for
+nested pack unintercepted-propagation models M0-M3 at matched unconditional component means.
+Writes ../outputs/figure12_reproduced.pdf/.png and ../outputs/figure12_metrics.json.
+"""
+import json
+import pathlib
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
+from numpy.polynomial.hermite import hermgauss
+from scipy.optimize import brentq
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "outputs"
+OUT.mkdir(parents=True, exist_ok=True)
+
+N_CELLS = 288
+H_CELL_0 = 1.5 * 3.4e-7 * 15.0  # 7.65e-6
+MU_P = 0.25
+MU_B = 0.15
+
+
+def gh_rule(n):
+    x, w = hermgauss(n)
+    return np.sqrt(2.0) * x, w / np.sqrt(np.pi)
+
+
+def sigmoid(x):
+    return 1.0 / (1.0 + np.exp(-np.clip(x, -35.0, 35.0)))
+
+
+def matched_logit(beta, target, z, w):
+    if abs(beta) < 1e-12:
+        return np.full_like(z, target)
+    a = brentq(lambda a0: float(np.dot(w, sigmoid(a0 + beta * z))) - target, -25.0, 25.0)
+    return sigmoid(a + beta * z)
+
+
+def eval_models(sw, bp, bb=None, h_cell=H_CELL_0, n_gh=60):
+    if bb is None:
+        bb = bp
+    z, w = gh_rule(n_gh)
+    W = np.exp(sw * z - 0.5 * sw ** 2) if sw > 0 else np.ones_like(z)
+    p0 = float(1.0 - np.exp(-N_CELLS * h_cell * MU_P * MU_B))
+    p1 = float(np.dot(w, 1.0 - np.exp(-N_CELLS * h_cell * W * MU_P * MU_B)))
+    qp = matched_logit(bp, MU_P, z, w)
+    qb = matched_logit(bb, MU_B, z, w)
+    p2 = float(np.dot(w, 1.0 - np.exp(-N_CELLS * h_cell * W * qp * MU_B)))
+    p3 = float(np.dot(w, 1.0 - np.exp(-N_CELLS * h_cell * W * qp * qb)))
+    pb_init = float(np.dot(w, W * qb) / np.dot(w, W))
+    t_wp = float(np.dot(w, (W - 1.0) * (qp - MU_P)) / MU_P)
+    t_wb = float(np.dot(w, (W - 1.0) * (qb - MU_B)) / MU_B)
+    t_pb = float(np.dot(w, (qp - MU_P) * (qb - MU_B)) / (MU_P * MU_B))
+    t_wpb = float(np.dot(w, (W - 1.0) * (qp - MU_P) * (qb - MU_B)) / (MU_P * MU_B))
+    return dict(p_m0=p0, m1=p1 / p0, m2=p2 / p0, m3=p3 / p0, p_bc_given_h=pb_init,
+                decomp=dict(t_wp=t_wp, t_wb=t_wb, t_pb=t_pb, t_wpb=t_wpb, sum=1 + t_wp + t_wb + t_pb + t_wpb))
+
+
+def compute_all():
+    sym_table = []
+    max_diff = 0.0
+    for sw in (0.8, 1.2):
+        for bc in (-0.8, 0.8, 1.5, 2.2):
+            r60 = eval_models(sw, bc, n_gh=60)
+            r120 = eval_models(sw, bc, n_gh=120)
+            max_diff = max(max_diff, abs(r60["m2"] - r120["m2"]), abs(r60["m3"] - r120["m3"]))
+            sym_table.append({"sigma_w": sw, "beta_cc": bc, "m2": round(r60["m2"], 4), "m3": round(r60["m3"], 4),
+                              "p_bc_given_h_pct": round(100 * r60["p_bc_given_h"], 2),
+                              "decomp": {k: round(v, 3) for k, v in r60["decomp"].items()}})
+    mixed = {}
+    for bp, bb in [(-0.8, -0.8), (-0.8, 0.8), (-0.8, 1.5), (-0.8, 2.2), (0.0, 2.2), (0.8, 2.2), (1.5, 2.2), (2.2, 2.2), (2.2, -0.8)]:
+        mixed[f"{bp:+.1f},{bb:+.1f}"] = round(eval_models(1.2, bp, bb)["m3"], 4)
+
+    metrics = {"p_m0": eval_models(0.8, 0.0)["p_m0"], "max_gh_60_vs_120_diff": max_diff,
+               "symmetric_table": sym_table, "mixed_sign_sw12": mixed,
+               "m1_20x_sw12": round(eval_models(1.2, 0.0, h_cell=20 * H_CELL_0)["m1"], 4)}
+    (OUT / "figure12_metrics.json").write_text(json.dumps(metrics, indent=2), encoding="utf-8")
+
+    # 3-panel plot
+    cmap = LinearSegmentedColormap.from_list("div", ["#123f7a", "#4a90d9", "#faf9f5", "#e58d4e", "#9e2a1c"])
+    norm = TwoSlopeNorm(vmin=-1.6, vcenter=0.0, vmax=3.4)
+    z, w = gh_rule(60)
+    p0 = metrics["p_m0"]
+    fig, axes = plt.subplots(1, 3, figsize=(12, 3.6), dpi=200)
+    cc = np.linspace(-0.8, 2.2, 80)
+    for sw, ls in [(0.8, "-"), (1.2, "--")]:
+        axes[0].plot(cc, [eval_models(sw, c)["m2"] for c in cc], color="#2b6cb0", ls=ls, label=f"M2 (sw={sw})")
+        axes[0].plot(cc, [eval_models(sw, c)["m3"] for c in cc], color="#c8651b", ls=ls, label=f"M3 (sw={sw})")
+    axes[0].axhline(1.0, color="#666666", ls=":", lw=0.8)
+    axes[0].set_yscale("log")
+    axes[0].set_title("(a) Model hierarchy")
+    axes[0].legend(fontsize=7, frameon=False)
+
+    sw_g = np.linspace(0.2, 1.2, 50)
+    cc_g = np.linspace(-0.8, 2.2, 60)
+    Zb = np.array([[np.log2(eval_models(s, c)["m3"]) for c in cc_g] for s in sw_g])
+    axes[1].pcolormesh(cc_g, sw_g, Zb, cmap=cmap, norm=norm, shading="gouraud")
+    axes[1].set_title("(b) Symmetric M3")
+
+    bp_g = np.linspace(-0.8, 2.2, 45)
+    bb_g = np.linspace(-0.8, 2.2, 45)
+    Zc = np.array([[np.log2(eval_models(1.2, p, b)["m3"]) for p in bp_g] for b in bb_g])
+    axes[2].pcolormesh(bp_g, bb_g, Zc, cmap=cmap, norm=norm, shading="gouraud")
+    axes[2].set_title("(c) Mixed-sign (sw=1.2)")
+
+    fig.tight_layout()
+    fig.savefig(OUT / "figure12_reproduced.pdf")
+    fig.savefig(OUT / "figure12_reproduced.png")
+    plt.close(fig)
+    print(f"Figure 12 verified: max |60-120 GH| diff = {max_diff:.2e}, peak M3 = {mixed['+2.2,+2.2']:.4f}x")
+    return metrics
+
+
+if __name__ == "__main__":
+    compute_all()

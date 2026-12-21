@@ -1,0 +1,9 @@
+study_id,label,t2_fresh_C,t2_aged_C,delta_t2_C,tier,qualitative_zero,doi_note
+Borner2017,Börner [27] 45 C SEI,217.5,219.0,1.5,0,False,10.1016/j.jpowsour.2016.12.041
+Ren2019,Ren [25] 55 C storage,213.3,213.3,0.0,0,False,10.1016/j.jpowsour.2018.12.011
+Waldmann2017a,Waldmann [28] 45 C SEI*,208.0,208.0,0.0,0,True,10.1016/j.jpowsour.2017.05.006
+Ren2019,Ren [25] -5 C plating,213.3,190.2,-23.1,1,False,10.1016/j.jpowsour.2018.12.011
+Li2019b,Li [26] 1.5C plating,215.5,171.4,-44.1,1,False,10.1016/j.apenergy.2019.03.180
+Waldmann2017a,Waldmann [28] 0 C plating,208.0,126.1,-81.9,2,False,10.1016/j.jpowsour.2017.05.006
+Li2019b,Li [26] 3C plating,215.5,103.9,-111.6,2,False,10.1016/j.apenergy.2019.03.180
+Zhang2024b,Zhang [29] post-knee,218.1,99.0,-119.1,2,False,10.1016/j.etran.2024.100353

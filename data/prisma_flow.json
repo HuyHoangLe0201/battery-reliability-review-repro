@@ -1,0 +1,26 @@
+{
+  "L1": 3091,
+  "L2": 52,
+  "L2b": 35,
+  "L3": 127,
+  "L4": 7,
+  "total": 3312,
+  "auto_excluded_net": 540,
+  "screened": 2772,
+  "screened_with_abstract": 1322,
+  "screened_without_decision": 0,
+  "excluded": 2311,
+  "excluded_by_reason": {
+    "E5": 1078,
+    "E6": 377,
+    "E4": 264,
+    "E3": 208,
+    "E1": 196,
+    "E7": 95,
+    "E2": 93
+  },
+  "maybe_unresolved": 84,
+  "included": 377,
+  "included_core": 160,
+  "included_support": 217
+}

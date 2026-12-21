@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Reproducibility package for: Beyond Lifetime Prediction: A Critical Review of Probabilistic Reliability Assessment for Lithium-Ion Batteries"
+message: "If you use this reproducibility package, please cite the accompanying Results in Engineering manuscript (RINENG-D-26-24430)."
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Kim-Anh
+  - family-names: Nguyen
+    given-names: Phi Long
+  - family-names: Le
+    given-names: Huy Hoang
+license: MIT
+repository-code: "https://github.com/HuyHoangLe0201/battery-reliability-review-repro"

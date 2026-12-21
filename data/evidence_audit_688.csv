@@ -1,0 +1,689 @@
+openalex_id,doi,year,theme,decision,double_coded,X,R,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,notes
+W2090006023,10.1149/2.040310jes,2013,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4412391193,10.3390/en18143708,2025,T7a,EXCLUDE,0,0,0,1,0,0,0,0,1,1,0,0,0,0,C1: quantum-assisted Monte Carlo and probabilistic modelling of degradation states; C6: 2.5 MWh lithium-ion battery storage system simulated; C7: degradation-aware dispatch optimisation of PV storage system
+W2013664705,10.1149/1.1392458,1999,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: lithium plating increases heat generation of negative electrode material
+W4362641013,10.1016/j.measurement.2023.112838,2023,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: physics-informed smooth particle filter for RUL prediction
+W3136359536,10.17775/cseejpes.2020.03260,2020,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: series-connected battery pack tests with one short-circuited cell
+W4409473623,10.1109/tii.2025.3556068,2025,T5b,EXCLUDE,1,0,0,0,0,0,0,1,1,0,0,0,0,1,C5: real-world electric vehicle data; C6: cell voltages of real-world EV battery pack; C11: recall rate of 94.77% reported
+W4392870249,10.1016/j.apenergy.2024.122989,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4281874603,10.1016/j.ress.2022.108651,2022,T2a,INCLUDE_SUPPORT,1,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: LSTM-based Wiener process degradation model; C2: closed-form probability density function of RUL
+W4206686719,10.1186/s10033-021-00668-y,2022,T4,INCLUDE_SUPPORT,1,0,0,1,1,0,0,0,1,0,0,1,0,0,"C1: Gaussian process regression with transferred deep learning; C2: pack and cell capacities probabilistically predicted; C6: lifetime prognostics of battery packs; C9: predicts each cell degradation in pack, reveals weakest cell"
+W3029120371,10.1109/tim.2020.2996004,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter framework with CVAE-based prior distribution
+W4307386963,10.1021/acsomega.2c04991,2022,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,1,0,0,C5: three electric vehicles in actual operation; C6: battery pack fault diagnosis and localization; C9: K-means reference cell reduces false alarms from cell inconsistency
+W4401474594,10.1016/j.egyai.2024.100413,2024,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2107969558,10.1149/2.1071501jes,2014,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4407462622,10.1109/tim.2025.3541667,2025,T2a,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: polynomial Wiener process with Bayesian online parameter estimation; C2: explicit probability density function of RUL derived
+W4390755578,10.1016/j.jechem.2023.12.043,2024,T4,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4200495042,10.3390/pr9122263,2021,T7a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,1,1,0,1,0,0,"C1: cells generated and varied stochastically in pack simulation; C6: battery pack life simulated until end-of-life; C7: cell replacement versus pack replacement, economic feasibility; C9: stochastic cell-to-cell variation, early-degraded cells in packs"
+W2625653345,10.1049/iet-rpg.2016.0958,2017,T2b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4391906277,10.1016/j.jpowsour.2024.234184,2024,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3096280412,10.1109/tie.2020.3034855,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: dynamic Bayesian network with particle filtering inference
+W3194606760,10.1109/jestpe.2021.3097827,2021,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,"C5: verified on real-vehicle operation data; C6: locates faults, incl. loose wire connections, in EV battery systems"
+W2166089402,10.1149/1.3294790,2010,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2061659083,10.1109/tie.2015.2393840,2015,T2a,INCLUDE_CORE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: nonlinear stochastic degradation process with Kalman filtering; C2: explicit probability density function of estimated RUL
+W3011501490,10.1109/tie.2020.2978688,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: shifting kernel particle filter prognostics
+W2782992689,10.1149/2.0501802jes,2018,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4407778277,10.1016/j.est.2025.115891,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4362636355,10.1016/j.est.2023.107232,2023,T3,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: SCADA data from operative utility-scale storage system; C6: utility-scale grid-connected lithium-ion battery energy storage system
+W2189231559,10.1016/j.apenergy.2015.10.019,2015,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2027136049,10.1149/1.1634273,2004,T2b,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2137854933,10.1109/tsmc.2013.2296276,2014,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: relevance vector machine (Bayesian) prognostic model
+W3207130879,10.1038/s41467-021-24404-1,2021,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4408151124,10.1149/1945-7111/adb804,2025,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"C8: lithium-plated aged cells show lower self-heating onset, higher hazard levels"
+W4390142383,10.1016/j.rineng.2023.101709,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2954252566,10.1016/j.jpowsour.2019.226774,2019,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4389477522,10.1016/j.compind.2023.104058,2023,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,"C1: Bayesian physics-informed neural network trained with ABC-SS; C2: predictions with flexible, realistic uncertainty quantification"
+W2266656317,10.1109/tie.2015.2494529,2015,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle-filter-based Lebesgue sampling diagnosis and prognosis
+W4391708202,10.1016/j.est.2024.110814,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4309774299,10.1016/j.apenergy.2022.120307,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4412615841,10.3390/batteries11080281,2025,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3014869563,10.1002/cssc.202000867,2020,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2169518199,10.1149/1.2054684,1994,T2b,MAYBE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2058407543,10.1149/2.022302jes,2012,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3010408268,10.1038/s41467-020-15235-7,2020,T4,INCLUDE_CORE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process model on impedance spectra
+W2920879126,10.1109/access.2019.2905740,2019,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: multiple Gaussian process regression models
+W4410965739,10.3390/batteries11060217,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: SOH estimation verified on battery pack; C9: variance of voltage means as pack inconsistency feature
+W4390788111,10.1016/j.jpowsour.2023.233948,2024,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2747227357,10.1016/j.apenergy.2017.08.170,2017,T7a,EXCLUDE,0,0,0,0,0,0,0,0,1,1,0,0,0,0,C6: residential PV lithium-ion battery system analysed; C7: cost-benefit of battery investment including degradation cost
+W7131083195,10.1155/er/9923180,2026,T2a,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Wiener process degradation model learned via physics-informed neural network
+W4394808552,10.1038/s41598-024-58891-1,2024,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2058845438,10.1109/tpel.2012.2235083,2013,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3006793235,10.1109/access.2020.2974401,2020,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,"C1: second-order central difference particle filter; C2: RUL probability density, average PDF width reported"
+W4396834119,10.1038/s41598-024-61526-0,2024,T3,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: magnetic field diagnosis extended to 18650 battery pack
+W4405412268,10.1016/j.egyai.2024.100462,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3017990358,10.1016/j.egyai.2020.100006,2020,T4,INCLUDE_CORE,0,0,0,1,1,0,0,0,0,0,0,0,1,0,C1: uncertainty quantified through prediction intervals; C2: prediction intervals for knee-point and knee-onset estimates; C10: proposes knee-point identification and new knee-onset concept
+W3137589955,10.1109/tie.2021.3063968,2021,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390587027,10.1038/s44172-023-00153-5,2024,T6,INCLUDE_CORE,1,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: parallel-string battery pack experiments; C9: divergent cell degradation and impedance under thermal gradients
+W4390843736,10.1016/j.geits.2024.100169,2024,T4,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,1,0,0,0,0,0,C1: dual Gaussian process regressions with particle filter; C6: SOH estimation validated on battery pack aging experiments
+W3089294463,10.1016/j.jpowsour.2020.228964,2020,T5b,EXCLUDE,1,0,0,1,0,0,0,1,1,0,0,0,0,0,C1: Gaussian distribution-based diagnosis coefficient and 3-sigma screening; C5: electric scooter operation data from cloud monitoring platform; C6: locates faulty cells in battery packs
+W4392543859,10.1109/access.2024.3374776,2024,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,1,0,0,C1: two-phase Wiener process with Bayesian online updating; C9: random effects from unit heterogeneity
+W4320712950,10.1109/jsen.2023.3243213,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4402177717,10.1149/1945-7111/ad76da,2024,T2b,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4403712227,10.1016/j.apenergy.2024.124645,2024,T7a,EXCLUDE,0,0,0,0,0,0,0,0,1,1,0,0,0,0,C6: island system lithium-ion battery storage modelled and sized; C7: degradation-aware cost optimisation of system sizing
+W2800318377,10.1080/1064119x.2018.1453567,2018,T6,MAYBE,0,0,0,1,1,0,1,0,1,1,0,0,0,0,C1: reliability modelling of lithium-ion batteries; C2: failure probability below 1% estimated; C4: pack failure probability below 1% in one year; C6: 38 kWh lithium-ion battery pack; C7: redundancy requirement of 7% battery capacity
+W2466649326,10.1149/2.0361609jes,2016,T6,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2888021360,10.1149/2.0111811jes,2018,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,1,0,1,0,0,"C6: xSyP module model with cell interconnections; C7: derives cell matching strategy, e.g. for second life; C9: cell-to-cell capacity and impedance variations"
+W4405842291,10.1016/j.jclepro.2024.144526,2024,T7a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,1,0,1,0,0,C6: series-parallel modules built from retired cells; C7: PSO and GA optimised regrouping for second life; C9: addresses cell-to-cell variations in parallel blocks
+W4410763160,10.1149/1945-7111/addd4e,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"C10: models knee-point dynamics, jointly predicts knee points"
+W4385517855,10.1016/j.apenergy.2023.121610,2023,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4396906593,10.1016/j.heliyon.2024.e31203,2024,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4375950205,10.3390/batteries9050264,2023,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,1,0,0,C9: detects unrevealed variations across units and abnormal degradations
+W2781764888,10.3390/en11010125,2018,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: cloud platform for large-scale BESS with battery modules
+W4404699297,10.1021/acsenergylett.4c02898,2024,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388920662,10.1016/j.est.2023.109796,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4412862444,10.1016/j.jpowsour.2025.238036,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4322761285,10.1016/j.etran.2023.100237,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4224022076,10.1016/j.etran.2022.100167,2022,T6,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,1,0,0,0,0,0,"C5: real-world in-vehicle measurement data; C6: cell, pack and vehicle-level battery tests"
+W3217465555,10.1109/jestpe.2021.3131696,2021,T5b,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,1,C1: Monte Carlo residual statistics under noise and model uncertainty; C11: low missed alarm rate and false alarm rate
+W4388579545,10.23919/ien.2023.0034,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression SOH model
+W4226397853,10.1109/tii.2022.3156965,2022,T4,INCLUDE_CORE,0,0,0,1,1,1,0,0,0,0,0,0,0,0,C1: Bayesian deep learning with epistemic and aleatoric uncertainty; C2: RUL predictions with quantified predictive uncertainty; C3: iterative calibration avoids under- and over-confident predictions
+W2754781500,10.3390/wevj7010041,2015,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4411926594,10.1016/j.apenergy.2025.126375,2025,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression within ageing-aware circuit model
+W4391620977,10.1109/tte.2024.3363238,2024,T5b,EXCLUDE,1,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: incipient multi-fault diagnosis for lithium-ion battery pack
+W4280644790,10.1016/j.geits.2022.100009,2022,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: real-world data from four electric vehicles; C6: differentiates flawed cells within battery pack
+W3183961146,10.1002/er.7013,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4385429279,10.3390/en16155725,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401893876,10.3390/pr12091806,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3103000140,10.1002/er.6197,2020,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4378086683,10.3390/inventions8030074,2023,T5b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4206481364,10.1109/tvt.2021.3134312,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: RUL predicted for different failure thresholds for second-life use
+W3038328565,10.1109/tte.2020.3006064,2020,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,"C6: fault diagnosis of pack with two series cells, two parallel branches"
+W3020697508,10.1149/1945-7111/ab8ce4,2020,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2609173771,10.1016/j.energy.2017.04.116,2017,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: smart-grid V2G algorithm optimised to minimise battery degradation
+W2171745759,10.1149/2.0861412jes,2014,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390815901,10.1149/1945-7111/ad1e3d,2024,T1,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4405948050,10.3390/batteries11010012,2024,T6,INCLUDE_SUPPORT,0,0,0,0,0,0,1,0,1,1,0,0,0,0,C4: operational reliability evaluation algorithm for BESS; C6: reconfigurable battery energy storage system analysed; C7: control algorithm for reliability improvement of the ESS
+W4205303226,10.1109/tvt.2021.3138959,2021,T4,EXCLUDE,0,0,0,1,0,0,0,0,1,0,0,0,0,0,C1: particle filter and Gaussian process regression models; C6: capacity and RUL prediction experiments on battery pack
+W4400579123,10.1109/tte.2024.3427334,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4392449737,10.1109/tte.2024.3373513,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2933557612,10.3390/inventions4020023,2019,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4315647761,10.3390/en16020803,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2079887321,10.1149/1.1391893,1999,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4402910283,10.1016/j.jechem.2024.09.032,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4206366608,10.1016/j.ijmecsci.2022.107090,2022,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2786791342,10.1109/tie.2018.2798606,2018,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2340971382,10.1149/2.044302jes,2012,T2b,INCLUDE_SUPPORT,0,0,0,1,1,0,1,0,0,0,0,1,0,0,C1: single-particle model predicts Gaussian lifetime statistics; C2: predicted lifetime distribution consistent with Gaussian statistics; C4: lifetime distribution for a sample of batteries; C9: lifetime variation across battery sample
+W4224246778,10.1016/j.jpowsour.2022.231423,2022,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,1,C11: mean warning and E-stop lead times over overcharge failure tests
+W2914322993,10.1016/j.est.2018.12.016,2019,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4366828833,10.3390/batteries9050237,2023,T5a,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4297238073,10.1016/j.jpowsour.2022.232129,2022,T2b,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2152492366,10.1149/1.1644601,2004,T2b,MAYBE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2496403198,10.1038/srep30248,2016,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4400033101,10.1109/tte.2024.3419148,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: diagnosis from battery module constant-current charging voltage curves
+W4385489664,10.1109/tie.2023.3299029,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: experiments on single cell and battery pack
+W4378083640,10.17775/cseejpes.2021.06860,2023,T7a,INCLUDE_SUPPORT,0,0,0,1,1,0,1,0,1,1,0,0,0,0,C1: Weibull reliability and CVaR risk under uncertainty; C2: second-life battery failure probability evaluated; C4: battery reliability modelled with Weibull distribution; C6: storage system aggregating new and second-life battery units; C7: risk-based two-stage optimal scheduling of storage system
+W4393076510,10.1016/j.xcrp.2024.101891,2024,T3,INCLUDE_CORE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: hierarchical Bayesian model for lifetime prediction
+W4391065455,10.1016/j.est.2024.110572,2024,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: RL controller balancing grid exchange and degradation costs
+W4412603981,10.1016/j.est.2025.117690,2025,T3,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: examines knee-point onset delayed or absent by ageing history
+W2909174164,10.1016/j.apenergy.2019.01.040,2019,T7a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: battery scheduling optimised with degradation cost model
+W2333401465,10.1109/tim.2016.2534258,2016,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: spherical cubature particle filter for RUL prediction
+W4285046303,10.1016/j.jechem.2022.07.005,2022,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4283029925,10.3390/en15124399,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4379157446,10.1016/j.est.2023.107745,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2762082327,10.1149/2.0801713jes,2017,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390534410,10.1109/tie.2023.3342289,2024,T5b,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression for ISC diagnosis
+W4390145093,10.1002/ente.202301065,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: SOH estimation validated on private battery pack datasets
+W4396877692,10.1109/tim.2024.3400362,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: state-space model of parallel lithium-ion battery packs
+W4401423402,10.1016/j.heliyon.2024.e35925,2024,T2a,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: adaptive Wiener process with particle filter; C2: RUL distribution derived via first hitting time
+W4365128451,10.1109/tte.2023.3266386,2023,T4,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: predicts aging trajectory knee point using physics-guided ML
+W4396243106,10.1002/adfm.202404495,2024,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4385145855,10.1016/j.geits.2023.100109,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: micro-short-circuit diagnosis in lithium-ion battery packs; C9: cell-to-cell inconsistency in SOC and aging considered
+W4220702940,10.1109/tte.2022.3162164,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4394721813,10.33961/jecst.2024.00241,2024,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4295046711,10.1109/tmech.2022.3202642,2022,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: unscented particle filter with EM noise estimation
+W4386136316,10.1038/s41598-023-33018-0,2023,T4,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,1,0,0,C1: Bayesian hybrid PINN capturing model-form and aleatory uncertainty; C9: battery-to-battery aleatory uncertainty modelled with fleet priors
+W1975752698,10.1039/c1ee02218k,2011,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2066988889,10.1038/ncomms7924,2015,T5a,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2939949495,10.1080/10937404.2019.1601815,2018,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4389635816,10.1016/j.est.2023.110045,2023,T6,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,1,0,0,C5: pack consistency evaluated from EV operation data; C6: lithium-ion battery packs in EVs evaluated; C9: quantifies cell inconsistency within battery packs
+W2963378837,10.3390/en12142784,2019,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: inheritance particle filter for RUL prediction
+W2566613396,10.1149/2.0761702jes,2016,T2b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2943323587,10.1109/tpel.2018.2873247,2019,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Rao-Blackwellization particle filter posterior estimation
+W4402903170,10.1038/s41467-024-52653-3,2024,T5a,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,1,0,0,C1: models variability of thermal runaway heat output; C2: predicts distribution of thermal runaway heat output; C9: cell-to-cell variability of thermal runaway heat release
+W4390412849,10.1021/acsomega.3c06796,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: actual operating data of electric vehicles; C6: all cells of vehicle battery pack analysed
+W2109539992,10.1109/tim.2014.2348613,2014,T4,INCLUDE_SUPPORT,1,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: probabilistic ensemble framework with uncertainty management; C2: ensemble describes prognostic uncertainty of RUL
+W4404716830,10.1038/s41467-024-54319-6,2024,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4404178682,10.1109/tte.2024.3493939,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2737992136,10.1002/er.3837,2017,T3,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,"C5: EV data logger, 4.6% capacity fade over 3 months driving; C6: EV battery system of 3 packs and 20 modules"
+W4388078024,10.3390/app132111943,2023,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388036298,10.1016/j.jpowsour.2023.233760,2023,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"C1: Wiener process reconstruction, Bayesian updating and Monte Carlo"
+W4386991629,10.1038/s41467-023-41226-5,2023,T5b,INCLUDE_CORE,1,0,0,0,0,0,0,1,1,1,0,0,0,0,"C5: 690,000 charging snippets from 347 EVs; C6: vehicle battery systems analysed for anomalies; C7: reduces expected EV battery fault and inspection costs"
+W4401822774,10.1016/j.heliyon.2024.e36236,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390887460,10.1109/tte.2024.3354302,2024,T4,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: uncertainty quantification with quantile regression; C2: RUL prediction uncertainty quantified via quantile regression
+W4361862408,10.1109/tim.2023.3260277,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter model for capacity degradation and RUL
+W4408663467,10.1038/s41467-025-57968-3,2025,T2b,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4235861296,10.1016/j.est.2020.101410,2020,T2a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,1,0,0,0,0,C1: Gaussian Process ageing model; C7: quantifies minimal number of laboratory tests required (test planning)
+W4386715033,10.3390/math11183884,2023,T7a,INCLUDE_CORE,0,0,0,1,0,0,0,0,1,1,0,0,0,0,C1: particle filtering with degradation distribution model; C6: multi-component system of lithium-ion batteries; C7: optimised opportunistic predictive maintenance minimising cost
+W4403424693,10.1016/j.resconrec.2024.107943,2024,T7a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,1,0,0,1,0,C7: conceptual model for cascading second- and third-life use; C10: SOH thresholds for second- and third-life applications
+W4406072020,10.1016/j.geits.2025.100267,2025,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter fused with CNN-GRU for RUL
+W3074222438,10.1109/tte.2020.3017090,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process and relevance vector machine regression applied
+W4389539319,10.1016/j.est.2023.109868,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: thermal runaway propagation tests at battery system level; C9: thermal runaway propagation between cells in modules
+W4411710526,10.1016/j.jclepro.2025.146055,2025,T7a,EXCLUDE,1,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: BESS sizing and new versus second-life cost-effectiveness evaluated
+W4398164319,10.1038/s41467-024-48779-z,2024,T4,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2530322448,10.1038/srep35051,2016,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,C9: cell-to-cell variation of 5473 fresh cells analysed
+W4390684418,10.1016/j.est.2023.110388,2024,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: application-based EOL: 20% automotive versus 50% deep-space
+W4411060372,10.3390/s25113564,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2417460170,10.1109/tsg.2016.2578950,2016,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386969566,10.1016/j.xcrp.2023.101596,2023,T3,INCLUDE_SUPPORT,1,0,0,0,0,0,0,1,1,0,0,0,0,0,"C5: driving data from over 600,000 customers; C6: aging diagnosis of vehicle battery systems from field data"
+W4400721792,10.1016/j.ress.2024.110351,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4406053386,10.1038/s41598-024-82778-w,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: active cell balancing within EV battery pack; C9: reduces SOC disparities caused by cell inconsistencies
+W2221761853,10.1149/2.0721514jes,2015,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W1974911053,10.1109/tia.2014.2321028,2014,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: proposes three-stage accelerated lifetime testing methodology (test planning)
+W3041758640,10.1149/1945-7111/aba44f,2020,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2905261921,10.1149/2.0311816jes,2018,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: jointly models high-temperature capacity degradation and thermal runaway
+W4385637458,10.3390/batteries9080413,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression for cycle life estimation
+W4363673154,10.3390/wevj14040101,2023,T5b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4285291819,10.1109/tsmc.2022.3185102,2022,T4,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Bayesian deep learning with variational inference; C2: failure probability and RUL uncertainty at any time
+W2295405103,10.1109/tie.2015.2461523,2015,T4,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: sparse Bayesian predictive modeling with bootstrap sampling
+W3048596141,10.1149/1945-7111/abae37,2020,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,C9: provides standard deviation of performance across similar cells
+W3047949753,10.1109/tvt.2020.3014932,2020,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: bootstrap-based uncertainty management method; C2: prediction interval of RUL
+W4387917812,10.1109/tia.2023.3327227,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4321021010,10.1109/tii.2023.3244342,2023,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4392380843,10.3390/batteries10030092,2024,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3146632696,10.1002/anie.202102593,2021,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: defines endurable Li plating amount for safe batteries
+W2040861280,10.1109/tim.2018.2853900,2018,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: enhanced mutated particle filter for RUL prediction
+W4365801545,10.1109/tte.2023.3267124,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Kalman filter fuses estimation and prediction models
+W4283703771,10.1016/j.jpowsour.2022.231805,2022,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4398617706,10.1016/j.ijoes.2024.100591,2024,T3,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: 10 in-service electric trucks over 3 years; C6: vehicle battery systems of in-service trucks
+W4406728798,10.1109/tpel.2025.3532588,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,C9: addresses electrochemical parameter inconsistency from manufacturing differences
+W4386857911,10.1109/tnnls.2023.3311443,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388059972,10.1016/j.est.2023.109370,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3127344709,10.1109/tvt.2021.3055811,2021,T4,MAYBE,1,0,0,1,0,0,0,0,0,0,0,0,1,0,C1: Gaussian process regression used for health-indicator threshold; C10: optimises health-indicator threshold that determines end of life
+W3025829211,10.3390/batteries6020030,2020,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3189958096,10.1109/jsen.2021.3102990,2021,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: unscented Kalman filter and improved unscented particle filter
+W2807247325,10.3390/en11061420,2018,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: hybrid Gaussian process function regression (Bayesian structure)
+W4289886548,10.1016/j.est.2022.105366,2022,T7a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: six Nissan Leaf second-life modules aged
+W3121464064,10.1016/j.isci.2021.102060,2021,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4378904843,10.3390/batteries9060301,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4317951923,10.1021/acs.jpcc.2c07752,2023,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2883301286,10.1149/2.0661810jes,2018,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386252821,10.1038/s41467-023-40995-3,2023,T5b,MAYBE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: identifies TR initiation and reversible-irreversible transition as imminent-TR criterion
+W3215804120,10.1016/j.ensm.2022.09.013,2022,T4,INCLUDE_SUPPORT,1,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: predicts knee-points and end-of-life points
+W4391301691,10.1155/2024/8185044,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4413910767,10.1038/s41598-025-17610-0,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401703573,10.3390/fractalfract8080485,2024,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: fractional Weibull process with compound Poisson shock model
+W2619257997,10.1016/j.jpowsour.2017.03.042,2017,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: experimental case of parallelized cells; C9: parallelized cells aged differently
+W3127817972,10.1149/1945-7111/abdde1,2021,T2b,INCLUDE_CORE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: uncertainty quantification via bootstrapping
+W4386737206,10.1109/tiv.2023.3315548,2023,T4,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4408399436,10.1109/tr.2025.3545037,2025,T6,INCLUDE_SUPPORT,1,0,0,1,1,0,1,0,1,1,0,1,0,0,C1: Wiener process unit degradation; C2: unit remaining useful lifetime distributions; C4: system reliability evaluated; C6: two-cell lithium-ion battery pack case study; C7: condition-based operation and maintenance strategy; C9: stochastically dependent load-sharing units
+W4321195933,10.1109/tii.2023.3246124,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4406082447,10.1002/aenm.202404997,2025,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2902992709,10.3389/fenrg.2018.00126,2018,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2153038352,10.1109/tim.2013.2292318,2014,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2612785070,10.3390/en10050691,2017,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4408398757,10.1016/j.renene.2025.122793,2025,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4410614084,10.1109/tpel.2025.3565730,2025,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386629687,10.1016/j.etran.2023.100283,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: uncertainty-aware data selection with model/measurement uncertainty approximation
+W3057127347,10.1109/jsen.2020.3017812,2020,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: large battery system of 432 cells; C9: cross-cell comparison of single cell voltages via PCA
+W2113142434,10.1149/2.0311410jes,2014,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4404307281,10.1109/access.2024.3497656,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4364856178,10.1109/tii.2023.3266403,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter in data-model interactive RUL approach
+W4411489042,10.1039/d5ee02217g,2025,T7a,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4377000548,10.1109/tase.2023.3274635,2023,T2a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: likelihood-based degradation drift model with hypothesis testing
+W3194370204,10.1002/er.7202,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2944571264,10.3390/app9091890,2019,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: relevance vector machine (sparse Bayesian model)
+W4295193284,10.1016/j.ress.2022.108804,2022,T6,INCLUDE_CORE,0,0,0,1,1,0,1,0,1,0,0,1,0,1,C1: reliability analysis with propagation and degradation simulations; C2: battery reliabilities computed; C4: reliability analysis of pack against cascading failures; C6: battery pack with thermal barriers; C9: cascading thermal failure propagation between cells; C11: thermal safety barriers modelled in reliability analysis
+W4407356621,10.1007/s43979-025-00119-w,2025,T5a,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4289341662,10.3390/en15155580,2022,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression combined with extended Kalman filter
+W4404142178,10.3390/batteries10110394,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4395011045,10.3390/batteries10040142,2024,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401926303,10.3390/app14177552,2024,T6,EXCLUDE,0,0,0,1,0,0,0,1,1,0,0,1,0,0,C1: Gaussian distribution 3-sigma screening of anomalous cells; C5: operation and maintenance data from energy storage station; C6: large-scale series battery pack; C9: cell consistency assessment and anomalous cell detection
+W4220872940,10.1039/d2cp00417h,2022,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4397047594,10.1080/14786451.2024.2337439,2024,T2a,EXCLUDE,0,0,0,1,1,0,1,0,0,0,0,0,0,0,C1: exponential distribution reliability model; C2: exponential lifetime distribution and expected life; C4: reliability analysis showing failure rate with age
+W4392876791,10.1016/j.est.2024.111265,2024,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4394006735,10.1016/j.jpowsour.2024.234185,2024,T3,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,1,0,0,C9: statistical analysis of cell performance across 40 cells
+W2989808303,10.1109/tia.2019.2955396,2019,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2964902931,10.1109/tie.2019.2931275,2019,T5b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3213995262,10.1109/tie.2021.3127035,2021,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: nonlinear Wiener process with posterior parameter updating
+W3135693631,10.1016/j.xcrp.2021.100351,2021,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2900208389,10.1149/2.0941814jes,2018,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4407836737,10.1016/j.geits.2025.100282,2025,T5b,INCLUDE_SUPPORT,1,0,0,1,0,0,0,0,1,0,0,1,0,0,C1: Monte Carlo simulation of variations; C6: simulates 8000 battery packs; C9: cell-to-cell and pack-level variations modelled
+W4412425595,10.1016/j.psep.2025.107563,2025,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386256436,10.3390/batteries9090438,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,1,C11: gas-signal warning lead time 16 to 26 min across cases
+W4407139473,10.1142/s0218539325500068,2025,T7a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,1,0,0,0,0,C1: unscented Kalman filter and particle filtering; C7: maintenance cost and availability metrics to select PHM methods
+W4386247037,10.1016/j.ress.2023.109603,2023,T4,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,0,1,0,C1: Bayesian neural network; C2: probabilistic predicted boundaries of degradation; C10: predicts battery knee and knee slope
+W4388075913,10.3390/batteries9110539,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4365790363,10.1109/tpel.2023.3266945,2023,T5b,EXCLUDE,0,0,0,1,0,0,0,0,1,0,0,1,0,0,C1: Bayesian probabilistic ensemble fault probability; C6: series battery packs diagnosed; C9: correlation coefficients between cross-cell voltages
+W4408015612,10.1016/j.apenergy.2025.125524,2025,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4391656464,10.1016/j.ress.2024.110002,2024,T4,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: quantile distribution of deep features; C2: SOH with confidence intervals and distribution
+W4317937466,10.1016/j.jechem.2023.01.016,2023,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: designs multi-step fast-charging protocol extending lifetime
+W4415991707,10.3390/batteries11110412,2025,T7a,EXCLUDE,1,0,0,0,0,0,0,0,1,1,0,0,0,0,C6: second-life battery energy storage system simulated; C7: techno-economic viability of second-life storage via NPV and IRR
+W4399990149,10.1109/tte.2024.3417949,2024,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: thermal runaway propagation tests on battery system; C9: examines thermal runaway propagation between cells
+W4413893945,10.1038/s41598-025-17145-4,2025,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: sensor data collected during vehicle operation; C6: EV battery system monitored in operation
+W4398170416,10.1002/adma.202402024,2024,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4392118054,10.30574/wjarr.2024.21.2.0553,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W7155360064,10.3390/batteries12050149,2026,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390665177,10.1002/inf2.12521,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2142925484,10.1149/1.1379740,2001,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4312605913,10.1109/tie.2022.3210588,2022,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: short-circuit diagnosis of series battery pack on test platform
+W4405107451,10.1016/j.egyai.2024.100458,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4319998223,10.1109/tmech.2023.3234770,2023,T5b,INCLUDE_SUPPORT,1,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: verified with real-world vehicle data; C6: series-connected battery pack soft short-circuit simulations
+W4407842756,10.3390/batteries11030086,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4405718153,10.1109/tte.2024.3521316,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter for capacity loss and SoH estimation
+W4387568434,10.3390/math11204263,2023,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4399913789,10.1016/j.est.2024.112659,2024,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4378348578,10.1021/acsami.3c03564,2023,T5b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4416101177,10.1016/j.rineng.2025.108100,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4410485234,10.1016/j.apenergy.2025.126040,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2072158120,10.1109/tste.2013.2273989,2013,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: methodology to select storage technology by cost per cycle
+W2943565918,10.3390/batteries5020042,2019,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: metrics proposed as predictors of accelerated degradation stage (knee)
+W4401774473,10.1002/qre.3641,2024,T2a,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: fractional stochastic processes with confidence bounds; C2: confidence bounds for Hurst parameter of battery degradation
+W3095053557,10.1149/1945-7111/abc4bc,2020,T1,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4399383061,10.1016/j.ress.2024.110251,2024,T2a,INCLUDE_CORE,1,0,0,1,1,0,0,0,0,0,0,0,0,0,"C1: stochastic differential equations for deterioration; C2: closed-form RUL distribution, applied to Li-ion batteries"
+W2762736364,10.1109/access.2017.2759094,2017,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression SOH model
+W4403228294,10.1016/j.apenergy.2024.124640,2024,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W7164050813,10.1038/s41598-026-56439-z,2026,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4292060475,10.1038/s41467-022-32422-w,2022,T4,INCLUDE_CORE,0,0,0,1,1,1,0,0,0,0,0,0,0,0,C1: probabilistic machine learning; C2: capacity forecasts with uncertainties; C3: predictions with calibrated uncertainties
+W3092212136,10.1016/j.egyai.2020.100032,2020,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388240307,10.1109/access.2023.3329508,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401512623,10.3390/en17163976,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2782694030,10.3390/en11010136,2018,T5b,EXCLUDE,1,0,0,0,0,0,0,1,1,0,0,0,0,0,"C5: EV operation data from OSMC-EV Beijing; C6: multiple-cell battery system, abnormal cell location"
+W4409454153,10.1016/j.est.2025.116541,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4293255168,10.1109/tpel.2022.3151620,2022,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: soft short-circuit experiments on series-connected battery pack
+W4322216852,10.1080/00207543.2023.2180308,2023,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: cobot inspection system for EV battery modules
+W4317436229,10.3390/batteries9020070,2023,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,1,0,0,0,0,1,"C5: data from a battery electric locomotive; C6: anomaly detection in large battery packs; C11: false-positive rate, false negatives, missed anomalies, detection time"
+W4321483936,10.1109/tte.2023.3247614,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3191186171,10.3389/fenrg.2021.702139,2021,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: fault diagnosis of lithium-ion battery pack system
+W3014024528,10.1016/j.cja.2020.01.007,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: F-distribution particle filter for RUL
+W4395448779,10.1149/1945-7111/ad4394,2024,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4409869426,10.1038/s44172-025-00409-2,2025,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,0,0,1,"C6: tested on 72-cell air-cooled pack; C11: detection in 13-45 min, zero false detections in 11 cycles"
+W2752452759,10.1109/tr.2017.2742298,2017,T2a,INCLUDE_CORE,1,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: diffusion process with semi-Markov working mode; C2: lifetime and RUL distributions via first hitting time
+W4406208332,10.1109/tim.2025.3527527,2025,T2a,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: neural representation-based Wiener process degradation model
+W3106691138,10.1109/tmech.2020.3040010,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression and relevance vector machine for SOH
+W3094551506,10.1109/mpe.2020.3014542,2020,T7a,INCLUDE_CORE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4361275779,10.3390/electronics12071603,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4413820901,10.1088/1361-6501/ae00e6,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2910740817,10.1109/tia.2019.2891213,2019,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3186024736,10.1109/tpel.2021.3098445,2021,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: battery system with interleaved voltage measurement and connection faults
+W4406416510,10.1109/tr.2024.3523180,2025,T2a,INCLUDE_CORE,0,0,0,1,1,0,1,0,0,0,0,1,0,0,C1: hierarchical Bayesian model with MCMC; C2: predictive lifetime inference; C4: lifetime inference at normal use from ADT across units; C9: random effects for unit-to-unit variation
+W2789625876,10.1109/tim.2018.2809138,2018,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filtering framework for RUL
+W4361297205,10.3390/en16073096,2023,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: confidence intervals for predictions; C2: confidence interval for each RUL prediction
+W2978202285,10.1109/tii.2019.2941747,2019,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression for calendar aging
+W4385819748,10.1109/access.2023.3304699,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4405896919,10.1038/s41598-024-82960-0,2024,T5b,INCLUDE_SUPPORT,0,0,0,1,1,0,0,1,1,0,0,0,0,0,C1: Gaussian process regression adaptive threshold; C2: estimated normal fluctuation range of cell voltages; C5: real EV data over 18 months; C6: cell voltages in EV battery systems
+W4390752657,10.1016/j.geits.2024.100171,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: degradation stages analysed and knee point predicted
+W1995447587,10.1149/2.013209jes,2012,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4402215394,10.1016/j.adapen.2024.100188,2024,T3,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: three EVs operated nearly three years; C6: EV battery system SOH from trip data
+W4377235648,10.1109/tte.2023.3278305,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2999053608,10.3390/en13020375,2020,T4,EXCLUDE,1,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression; C2: SOH prediction with probability predictions
+W4391071400,10.1016/j.geits.2024.100165,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: simulations extended to battery pack
+W2165413597,10.1149/2.0621506jes,2015,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386250792,10.3390/batteries9090441,2023,T2a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2790625295,10.1109/tvt.2018.2805189,2018,T4,INCLUDE_CORE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Monte Carlo simulation; C2: probabilistic RUL prediction
+W4388214248,10.1371/journal.pone.0293753,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4323022530,10.1109/tim.2023.3251391,2023,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: particle filter-LSTM hybrid; C2: PDF of capacity and RUL
+W2754331803,10.1109/tvt.2017.2751218,2017,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4285177192,10.1109/tpel.2022.3173464,2022,T4,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: real-world data from 40 operating EVs; C6: EV battery system IC curves
+W4408032682,10.1038/s41598-025-91815-1,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2025959454,10.1149/1.1377592,2001,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: predicts oven-exposure certification test response for new designs
+W2990642239,10.1021/acsami.9b16589,2019,T5a,INCLUDE_CORE,1,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: plated lithium from fast charging triggers earlier thermal runaway
+W4404102599,10.1109/tte.2024.3492135,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4406518240,10.1016/j.jclepro.2025.144752,2025,T7a,EXCLUDE,1,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: forecasting end-of-life automotive traction battery packs
+W2052648206,10.1149/1.3043429,2009,T2b,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4412087331,10.3390/ai6070149,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4414802079,10.1016/j.elecom.2025.108052,2025,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2792657775,10.1109/tie.2018.2808918,2018,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,1,0,0,0,0,C1: Monte Carlo simulation of RUL uncertainty; C2: RUL predictions with standard deviations; C7: accelerated aging test time reduced 70-85%
+W4400624351,10.1016/j.ijoes.2024.100719,2024,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: probability density function for RUL; C2: RUL predicted as probability density function
+W4380765985,10.1109/jas.2023.123531,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2602045209,10.1149/2.0461706jes,2017,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4380876121,10.1109/tste.2023.3285453,2023,T7a,EXCLUDE,0,0,0,0,0,0,0,0,1,1,0,0,0,0,"C6: Li-ion battery energy storage system model; C7: degradation-aware operation optimisation, 45% less degradation"
+W2071909054,10.1109/tia.2014.2345951,2014,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: packs of parallel-connected cells tested; C9: inconsistency of differently degraded cells in parallel
+W2997370046,10.1109/access.2019.2962502,2019,T2a,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Bayesian updated Wiener process; C2: analytical RUL distribution via first passage time
+W2071608862,10.1002/er.1668,2009,T6,INCLUDE_CORE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: accommodation of cell variations in pack model; C9: capacity variations quantified across 100 cells
+W4387813022,10.3390/su152015084,2023,T4,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: real EV operational data; C6: EV battery system health indicators
+W4390843865,10.1016/j.geits.2024.100162,2024,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: battery pack model constructed; C9: different electrical and thermal effects among cells
+W2842161686,10.1109/access.2018.2854224,2018,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: unscented particle filter representing estimation uncertainty
+W2115233498,10.1109/mim.2008.4579269,2008,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4392031674,10.3390/info15030124,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4366481726,10.1016/j.jclepro.2023.137220,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4384928021,10.1088/1361-6501/ace925,2023,T2a,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Wiener process and Monte Carlo dropout; C2: predicted RUL distribution with changeable form
+W4407041111,10.3390/app15031457,2025,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2519625742,10.1016/j.apenergy.2016.08.160,2016,T5a,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,1,0,C6: seven-cell energy storage module heating tests; C9: thermal runaway propagation between cells; C10: self-accelerating decomposition temperature as critical TR trigger
+W4308525905,10.1016/j.apenergy.2022.120235,2022,T7a,INCLUDE_CORE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,"C5: cells, modules, packs retired from Nissan Leaf vehicles; C6: 203 modules and 3 battery packs"
+W1762539409,10.1149/2.0291510jes,2015,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3042828663,10.1109/access.2020.3006157,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: electrochemical-model-based particle filter for RUL
+W3196731055,10.1109/tim.2021.3111009,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2745830303,10.1038/s41598-017-09784-z,2017,T5a,MAYBE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2966520447,10.1016/j.est.2019.100819,2019,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2781839305,10.1109/tie.2017.2786199,2018,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: impedance-based BMS for multicell batteries tracking each cell; C9: detects emerging cell mismatches within multicell batteries
+W2919002915,10.1016/j.jhazmat.2019.02.108,2019,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2995104800,10.3390/batteries6010001,2019,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2737468872,10.1109/tim.2017.2717278,2017,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Wiener degradation model with t-distributed errors and variational Bayes
+W4319866209,10.1109/tpel.2023.3241072,2023,T3,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4406144000,10.3390/app15020516,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4288032532,10.1016/j.apenergy.2022.119678,2022,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: fault diagnosis tested on eight series-connected cells in a pack; C9: inconsistency evaluation among cells of the series-connected pack
+W4376607939,10.1109/tie.2023.3274874,2023,T7a,INCLUDE_CORE,0,0,0,1,1,0,0,0,0,1,0,0,0,0,C1: quantile regression and KDE uncertainty quantification; C2: probability density of predicted capacity at each cycle stage; C7: cost-based dynamic maintenance decision chosen at each cycle stage
+W2002348072,10.1155/2012/395838,2012,T3,EXCLUDE,1,0,0,1,0,0,0,0,0,1,0,1,0,0,C1: compares relative importance of uncertainties in component properties; C7: rational procedure to set component quality control specifications; C9: quantifies cell-to-cell variability arising from material variability
+W4390660142,10.1109/tte.2024.3350878,2024,T3,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: DC reconfigurable battery system of 16 cells built and tested
+W2922186749,10.1002/er.4397,2019,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4408260875,10.1016/j.electacta.2025.145988,2025,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression among compared SOH estimation methods
+W2980373352,10.1109/tii.2019.2948018,2019,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: adaptive Brownian motion (Wiener) degradation model with AEKF
+W4405187692,10.3390/batteries10120437,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: AI-driven particle filter for SOH and RUL prediction
+W2513813932,10.1039/c6ra19482f,2016,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2883935282,10.1149/2.0721810jes,2018,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: thermal failure propagation experiments on battery packs; C9: domino effect of thermal failure propagation between cells
+W4390755659,10.1109/tie.2023.3344825,2024,T4,INCLUDE_CORE,0,0,0,1,1,1,0,0,0,0,0,1,0,0,C1: Bayesian neural network with uncertainty calibration; C2: SOH estimates with quantified estimation uncertainty; C3: reports well-calibrated estimation uncertainty; C9: models uncertainty from unit-to-unit health variability of retired batteries
+W4321488220,10.1109/tvt.2023.3247722,2023,T5b,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: set-valued observer with ellipsoidal bounds on modeling errors and noise
+W2942016856,10.1109/access.2019.2913163,2019,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: bat-based particle filter updates neural network degradation model
+W4384342452,10.3390/batteries9070376,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4385834332,10.1109/tte.2023.3305555,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3003314881,10.1038/s41598-020-58021-7,2020,T5b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W7163037036,10.1371/journal.pone.0343872,2026,T2a,EXCLUDE,0,0,0,1,1,0,1,0,0,0,0,1,0,0,"C1: Weibull survival analysis and parameter uncertainty propagation; C2: probabilistic life prediction rather than purely deterministic estimation; C4: Weibull survival analysis for probabilistic reliability assessment; C9: accounts for inter-cell variability, life divergence of identical cells"
+W2187147423,10.1109/tr.2015.2451074,2015,T2a,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4317734014,10.3390/su15032052,2023,T3,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: datasets from real-world electric vehicles in operation; C6: SOH estimation for battery systems of real-world EVs
+W2965733862,10.1109/tvt.2019.2932605,2019,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2316625071,10.1021/jp510071d,2014,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4407870424,10.1016/j.applthermaleng.2025.126062,2025,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,1,C11: warning lead margins over 1000 s and 6000 s across heating patterns
+W2891331467,10.1109/tvt.2018.2869982,2018,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2922100345,10.1109/tr.2019.2896230,2019,T2a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: fractional Brownian motion with unscented particle filter posterior estimation
+W4405325319,10.1016/j.apenergy.2024.125087,2024,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,1,0,0,1,0,0,C5: field data from battery electric locomotive in nominal operation; C6: short circuit detection in 3P-22S locomotive battery pack; C9: cell-to-cell comparison of leakage currents despite cell heterogeneities
+W2104245774,10.1149/2.061311jes,2013,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4411167072,10.1038/s44172-025-00442-1,2025,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: proposes strain trigger point for thermal runaway onset
+W4389830957,10.1016/j.etran.2023.100305,2023,T7b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: thermal runaway propagation and cell-to-pack integration analysis; C9: thermal runaway propagation between cells compared across chemistries
+W4313598793,10.1109/jas.2023.123024,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4384103861,10.1016/j.est.2023.108016,2023,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4404369169,10.1016/j.jpowsour.2024.235767,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4415593441,10.1109/ojcs.2025.3625209,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4414490916,10.1038/s41467-025-63678-7,2025,T3,INCLUDE_CORE,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"C5: data from over ten million shared e-bike batteries, cloud deployment"
+W4401612542,10.59717/j.xinn-energy.2024.100041,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2554367017,10.1109/tpwrs.2016.2626392,2016,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: cost-minimizing dispatch strategies using aging-based battery usage cost
+W4385633663,10.1002/qre.3424,2023,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Bayesian neural network with Monte Carlo dropout; C2: quantified uncertainty used to calculate confidence of SOH estimates
+W3165836753,10.1016/j.egyr.2021.05.019,2021,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Monte Carlo dropout with GRU; C2: RUL probability distribution and 95% confidence interval
+W4322763112,10.1149/1945-7111/acc09f,2023,T7a,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4391563017,10.3390/en17040788,2024,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: techno-economic planning of storage with new versus second-life Li-ion
+W2782996909,10.1149/2.1181714jes,2018,T2b,MAYBE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2021615999,10.1149/2.049210jes,2012,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386494588,10.1109/tii.2023.3308336,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4400772242,10.1109/tia.2024.3429452,2024,T4,EXCLUDE,1,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: repeated prediction samples quantify RUL uncertainty; C2: 95% confidence interval of predicted RUL
+W4320516722,10.1016/j.est.2023.106790,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2791632718,10.1109/access.2018.2816684,2018,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: particle filter with exponential degradation model; C2: RUL prediction mean and probability distribution histogram
+W4391357793,10.1016/j.heliyon.2024.e25298,2024,T5b,EXCLUDE,1,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: thermal fault localization tested on 1P3S battery pack datasets
+W4312260743,10.35833/mpce.2021.000197,2022,T6,INCLUDE_CORE,1,0,0,1,1,0,1,1,1,0,0,0,0,0,C1: universal generating function multi-state reliability model; C2: BES reliability computed as a probabilistic output; C4: reliability assessment algorithm for battery energy storage systems; C5: case study with actual bus operating data; C6: BES system reliability built from constituent battery cells
+W3022408701,10.1016/j.est.2020.101409,2020,T2b,EXCLUDE,1,0,0,1,0,0,0,0,0,1,0,0,0,0,C1: Gaussian Process ageing model with tailored covariance function; C7: quantifies minimal number of laboratory tests for accurate model
+W4381434049,10.3390/batteries9060332,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390046273,10.36001/ijphm.2023.v14i2.3587,2023,T3,MAYBE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: 26 battery packs of two 18650 cells tested
+W4220776750,10.1016/j.isci.2022.104172,2022,T5b,INCLUDE_CORE,0,0,0,0,0,0,0,1,0,0,0,0,0,0,C5: EV battery data recorded and uploaded to the cloud
+W2966564869,10.3390/app9153012,2019,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386496648,10.3390/s23187737,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4403827983,10.3390/batteries10110380,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3008211866,10.3390/batteries6010014,2020,T2b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4283371044,10.1016/j.jpowsour.2022.231110,2022,T4,INCLUDE_CORE,1,0,0,0,0,0,0,1,0,0,0,1,0,0,C5: real-world fleet data from 7296 plug-in hybrid EVs; C9: cell-individualised adapted models address cell-to-cell variations
+W2994638732,10.1002/er.5002,2019,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: extended Kalman particle filter for RUL prediction
+W4400309605,10.15407/srenergy2024.03.021,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4394963096,10.3390/batteries10040139,2024,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4226395004,10.1109/tr.2022.3159273,2022,T2a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Wiener process with Ornstein-Uhlenbeck random time-varying covariate
+W2774791859,10.1109/tie.2017.2782224,2017,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter estimates impedance degradation parameters under measurement noise
+W4315489377,10.1109/tvt.2023.3234159,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: ensemble particle filter with data noise quantification
+W3135574545,10.1109/tie.2021.3060675,2021,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Monte Carlo method manages measurement and prognosis uncertainties
+W4391697049,10.1109/tte.2024.3365028,2024,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: 192-cell Nissan Leaf pack electro-thermal aging model; C9: normally-distributed cell-to-cell capacity variation and its effects studied
+W4311630575,10.3390/s22239522,2022,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter core combined with Kalman filter for RUL
+W1984714399,10.1149/2.053304jes,2013,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W7143321471,10.5281/zenodo.19339713,2026,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: knee-onset detection compared with fixed 85% and 80% capacity thresholds
+W2791494814,10.1109/tie.2018.2813964,2018,T2a,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Brownian motion degradation model with particle filtering; C2: RUL first hitting time follows inverse Gaussian distribution
+W7105545732,10.1016/j.apenergy.2025.127013,2025,T6,INCLUDE_CORE,0,0,0,1,1,0,1,0,1,0,0,1,0,1,C1: Bayesian fault propagation network; C2: provides failure probability for BESS safety; C4: dynamic reliability analysis giving BESS failure probability; C6: BESS with twelve packs and 216 cells; C9: failure propagation paths and fault coupling within BESS; C11: fault blocking conditions such as firefighting modelled in reliability
+W2766793398,10.1002/advs.201700369,2017,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4313022748,10.1177/17483026221130598,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4402401620,10.1109/access.2024.3455255,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4292825905,10.1109/tpwrs.2022.3200952,2022,T6,INCLUDE_SUPPORT,0,0,0,1,1,0,1,0,1,1,1,1,0,0,C1: multi-state model and Monte Carlo uncertainty scenarios; C2: BESS reliability from multi-state model; C4: reliability of large-scale grid-connected BESS assessed; C6: large-scale BESS with interacting batteries modelled; C7: optimal BESS scheduling subject to thermal conditions; C8: joint modelling of aging and thermal runaway propagation; C9: sequential TR and heat-induced degradation of surrounding batteries
+W4297094429,10.1109/tte.2022.3209629,2022,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression and Kalman filter with uncertainty assessment; C2: EOL prediction with range of prediction uncertainty
+W1994870699,10.1109/tcst.2013.2239296,2013,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: fault isolation and estimation for three-cell battery string
+W3096710383,10.1177/0142331220966425,2020,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4409454085,10.1016/j.est.2025.116559,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2735026081,10.23919/acc.2017.7963578,2017,T2b,INCLUDE_CORE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4391309666,10.1016/j.jechem.2024.01.037,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression among models applied for SOH estimation
+W3097061519,10.1016/j.etran.2020.100087,2020,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: aged cycled cells versus fresh cells under mechanical crush safety tests
+W2797078627,10.1109/tcst.2018.2819965,2018,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gauss-Hermite particle filter updates degradation model for RUL prediction
+W3109793512,10.1149/1945-7111/abc8c0,2020,T5a,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4403896537,10.1016/j.xcrp.2024.102258,2024,T3,INCLUDE_CORE,0,0,0,1,0,0,0,1,1,0,0,1,0,0,"C1: recursive spatiotemporal Gaussian processes, probabilistic fault detection rules; C5: 28 battery systems returned to manufacturer under warranty; C6: battery systems of eight series-connected cells, 224 cells total; C9: often single cell abnormal or knee point, weakest-link series failure"
+W4393302772,10.1016/j.jpowsour.2024.234386,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4380686510,10.3390/batteries9060325,2023,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2998038350,10.1016/j.apenergy.2019.114360,2019,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: degradation-aware scheduling of grid energy storage in market operation
+W4377287659,10.3390/en16104232,2023,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: investigates mechanisms causing knee point and accelerated fade near EOL
+W3114628019,10.1109/tie.2020.3044779,2020,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3109155383,10.1021/acsami.0c18185,2020,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: overdischarge-induced degradation analysed and its safety hazards systematically explored
+W4295934982,10.1109/tii.2022.3206776,2022,T4,MAYBE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: uncertainty expression included in self-trained lifetime model; C2: probabilistic prediction of future capacities provided
+W3037304217,10.1109/access.2020.3005229,2020,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2151708738,10.1177/1748006xjrr342,2011,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filtering framework with statistical noise estimates for RUL
+W3124403856,10.3390/app11031099,2021,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4387768334,10.1016/j.jpowsour.2023.233686,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression extrapolates electrochemical parameter trajectories for RUL
+W3206718420,10.1109/tte.2021.3118691,2021,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: two to four parallel-connected cells tested; C9: impedance and capacity inconsistencies among parallel-connected cells diagnosed
+W4406063901,10.1016/j.apenergy.2024.125221,2025,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4412678828,10.1038/s41598-025-13188-9,2025,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,1,"C6: GNN learns topology and coupling among batteries for fault localization; C11: fault localization evaluated with precision, recall and F1-score"
+W4400329483,10.3390/electronics13132619,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: adaptive unscented Kalman filter adds uncertainty representation to RUL prediction
+W2146413967,10.3390/en8076509,2015,T5b,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: EKF residual evaluated by statistical inference to detect sensor faults
+W4328135804,10.1016/j.prime.2023.100142,2023,T3,INCLUDE_SUPPORT,0,0,0,1,1,0,1,0,0,1,0,1,0,0,"C1: nonlinear mixed-effects models, lognormal and Weibull distributions, bootstrap; C2: lifetime distributions of cells estimated from capacity loss; C4: log-normal and Weibull lifetime distributions across tested cells; C7: identifies accelerated-test stress ranges to support reasonable test plans; C9: nonlinear mixed-effects models with random effects across cells"
+W4366994514,10.1016/j.egyr.2023.04.148,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: ISC fault detection and localization in battery energy storage system
+W4298130321,10.1016/j.est.2022.105768,2022,T7a,EXCLUDE,0,0,0,0,0,0,0,0,1,1,0,0,0,0,C6: hybrid HE/HP battery pack topology designed for EV; C7: multi-objective genetic algorithm sizing of hybrid battery pack
+W3048918085,10.1109/ojies.2020.3015396,2020,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4285303911,10.1109/tpel.2022.3182135,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3116134571,10.1016/j.etran.2020.100100,2020,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4402786551,10.1016/j.apenergy.2024.124546,2024,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: estimates break-even V2G compensation from degradation and infrastructure costs
+W4353046713,10.1016/j.ijoes.2023.100122,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: chaotic PSO-improved particle filter for RUL prediction
+W1895419283,10.1149/1.3374634,2010,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4372232678,10.1016/j.applthermaleng.2023.120685,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: thermal runaway tests on pristine versus aged NMC and LFP cells
+W4399168616,10.1109/tec.2024.3407136,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: composite Gaussian process regression for SOH estimation
+W2972216679,10.1149/2.0981913jes,2019,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4405194697,10.1038/s41560-024-01675-8,2024,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2508700492,10.1038/srep32578,2016,T5a,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: proposes criterion for predicting onset of soft internal short
+W4386102763,10.1016/j.etran.2023.100274,2023,T3,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,0,1,0,0,0,0,C5: field data from 82 electric buses and six electric boats; C7: simulates charging strategies and their impact on degradation stress factors
+W4407767226,10.1038/s41598-025-90810-w,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,1,C11: anomaly detection reported with no false negatives
+W3092945008,10.1016/j.jpowsour.2020.229026,2020,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401357388,10.1109/tpel.2024.3438804,2024,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4317670158,10.1016/j.est.2023.106654,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3188518847,10.1109/access.2021.3102607,2021,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: interacting multiple model generates mode probabilities linked to ageing
+W4377000595,10.1109/tase.2023.3274648,2023,T4,MAYBE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2432109808,10.1109/tvt.2015.2473841,2015,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W1988117495,10.1109/tr.2014.2385069,2015,T4,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter with Markov-chain statistical characterization of use uncertainty
+W4319843993,10.1002/aenm.202203767,2023,T2b,INCLUDE_SUPPORT,1,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: smart charging strategy optimized to minimize Li deposition and time
+W4411074534,10.1149/1945-7111/ade128,2025,T2a,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: inverse Gaussian process with Bayesian updating and EM estimation; C2: real-time reliability assessment of batteries from degradation model
+W3016438359,10.1109/tie.2020.2984980,2020,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4220920397,10.1016/j.egyai.2022.100158,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2943460745,10.3390/en12091685,2019,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Wiener process degradation model with Bayesian online parameter updating
+W4413345017,10.1016/j.energy.2025.138070,2025,T4,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: field data of 200 hybrid electric vehicles; C6: SOH estimation for vehicle battery packs
+W4403022149,10.1109/tte.2024.3471626,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388616032,10.1002/batt.202300313,2023,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2953131344,10.1109/access.2019.2923095,2019,T2a,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,1,0,0,C1: nonlinear Wiener process with Bayesian updating of random parameters; C9: random variables represent individual (personality) features of each battery
+W2620867402,10.1109/tps.2017.2706088,2017,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4403263288,10.1038/s41598-024-74755-0,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: dual Gaussian process regression model for RUL prediction
+W2563799760,10.1016/j.jpowsour.2016.11.092,2016,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: P2D model extended to battery pack layout; C9: predicts cell-to-cell variation and differential cell ageing in pack
+W2770378831,10.1016/j.cja.2017.11.010,2017,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: relevance vector machine with uncertainty management fused with Kalman filter
+W4319786180,10.3390/batteries9020120,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2912560232,10.1109/tie.2019.2893867,2019,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2969559795,10.1039/c9se00500e,2019,T1,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4409284477,10.3390/wevj16040224,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4398134102,10.1016/j.isci.2024.109980,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: copula joint mixture Weibull model and multi-output Gaussian process
+W4402125701,10.1038/s41467-024-52030-0,2024,T7a,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: optimizes reuse and recycling pathways for retired EV batteries
+W4389305267,10.1016/j.xcrp.2023.101720,2023,T3,INCLUDE_CORE,0,0,0,1,1,0,0,1,0,0,0,0,0,0,C1: machine learning prediction with quantified prediction uncertainty; C2: aging trajectory predictions delivered with quantified uncertainty; C5: field data from 60 electric vehicles over four years
+W2911531028,10.1016/j.jpowsour.2019.01.077,2019,T7b,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: identifies high-risk ISC failure scenarios for cell safety testing
+W4385729163,10.1002/qre.3429,2023,T6,INCLUDE_SUPPORT,0,0,0,1,1,0,1,0,1,0,0,1,0,0,C1: Dempster-Shafer evidence theory for epistemic uncertainty in reliability; C2: system reliability delivered with evidence-theory uncertainty; C4: reliability evaluation of two-level balanced battery pack systems; C6: lithium-ion battery packs with modules and in-module components; C9: performance differences and sharing among modules and components modelled
+W1965972232,10.1149/1.1836126,2004,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3118760717,10.1109/access.2020.3026552,2020,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2563343938,10.1016/j.jpowsour.2016.12.011,2016,T1,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4409069262,10.1016/j.geits.2025.100301,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388696157,10.1016/j.joule.2023.10.011,2023,T3,INCLUDE_CORE,0,0,0,0,0,0,0,1,1,0,0,1,0,0,C5: Nissan Leaf cells aged in real-world EV usage; C6: cells at different orientations and locations within the pack; C9: vertically versus horizontally aligned cells show distinct ageing
+W4376139168,10.1002/aenm.202300368,2023,T5a,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"C8: ISC triggering, ISC mode and thermal runaway of aged versus fresh cells"
+W4386969436,10.1149/1945-7111/acf0ef,2023,T4,EXCLUDE,0,0,0,0,0,0,0,1,0,0,0,0,0,0,C5: vehicle field data used with lab and synthetic data
+W4405179741,10.1109/tpel.2024.3512516,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression estimates SOH from reconstructed features
+W4367625720,10.3390/en16093855,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3042969886,10.1016/j.jpowsour.2020.228585,2020,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3134980924,10.1002/batt.202100046,2021,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: cells stored at 100% SoC and T>=40 C develop internal shorts
+W4313855657,10.1109/tie.2023.3234127,2023,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2839464989,10.1021/acsami.8b09131,2018,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4408859582,10.1109/tpel.2025.3553956,2025,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: multivariate Gaussian process regression maps proxy labels to SOH
+W3126037838,10.1109/access.2021.3052866,2021,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,1,0,0,1,0,1,C5: real-world pre-fault data of EVs that suffered thermal runaway; C6: battery system cell signals with outlier detection among cells; C9: signal analysis eliminates cell state inconsistency in battery system; C11: reduced false alarms and earlier detection than BMS across EVs
+W4380355671,10.1109/tte.2023.3283572,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression for SOH estimation from new HI
+W4378078476,10.3390/en16104243,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390956144,10.1109/tmech.2023.3348519,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4402473707,10.1109/tie.2024.3447749,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3134215582,10.1109/tie.2021.3062267,2021,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2799437548,10.3390/en11051031,2018,T3,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,C9: initial and ageing-induced cell-to-cell variations in commercial cell batch
+W4319303356,10.1109/tte.2023.3243032,2023,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4387537263,10.1016/j.eswa.2023.122041,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3196397843,10.1109/tie.2021.3109527,2021,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter integrated with deep belief network for prognosis
+W2760646132,10.1109/tia.2017.2756026,2017,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2759688895,10.3390/en10101503,2017,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: fault diagnosis implemented in 12-cell series battery-pack prototype
+W4406959139,10.1016/j.est.2025.115357,2025,T3,INCLUDE_CORE,0,0,0,0,0,0,0,1,0,1,0,0,0,0,C5: lab degradation compared with field vehicle application under real-world conditions; C7: evaluates accelerated versus realistic test profiles and transferability
+W4402436275,10.1016/j.cej.2024.155588,2024,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"C10: identifies thresholds for severe degradation, linear-to-nonlinear transition at 10% loss"
+W4399214958,10.1038/s41598-024-63160-2,2024,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression and Gaussian noise state space; C2: confidence intervals of RUL calculated
+W4379034005,10.1109/tec.2023.3282017,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4392385783,10.1002/batt.202400002,2024,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4368617910,10.1016/j.jpowsour.2023.233118,2023,T1,INCLUDE_SUPPORT,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W1885776340,10.1149/2.0921509jes,2015,T6,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: thermal runaway tests on LIB module configurations; C9: cell-to-cell thermal runaway propagation characterized
+W2917334496,10.1109/tie.2019.2899565,2019,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: external short circuit diagnosis for battery packs with series cells
+W2930170006,10.1149/2.0661906jes,2019,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2800653691,10.1149/2.0611807jes,2018,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: cycling lowers thermal runaway initiation temperature and raises released energy
+W3202098842,10.1016/j.etran.2021.100137,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3164777047,10.1016/j.resconrec.2021.105658,2021,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2766051132,10.1149/2.1501713jes,2017,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390499023,10.1016/j.xcrp.2023.101763,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: structured kernel interpolation Gaussian process regression for capacity
+W7128532226,10.1038/s41598-026-39034-0,2026,T4,EXCLUDE,0,0,0,1,0,0,0,0,1,1,0,0,0,0,C1: Monte Carlo-based lifecycle assessment; C6: 50 kWh second-life storage and repurposed modules tested; C7: HOMER system optimization and second-life storage cost evaluation
+W4399889828,10.1002/aenm.202400894,2024,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W7164054573,10.3390/pr14121864,2026,T4,EXCLUDE,0,0,0,0,0,0,0,0,1,1,0,0,0,0,"C6: two 48 V modules tested, 5-MW/10-MWh system analysed; C7: degradation-aware day-ahead charge/discharge scheduling and arbitrage evaluation"
+W2017527403,10.3390/en6083654,2013,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388759483,10.3390/fractalfract7110827,2023,T2a,EXCLUDE,1,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: fractional Levy stable motion with Monte Carlo simulation; C2: quantitative estimation of RUL uncertainty
+W4285128407,10.1109/tim.2022.3181307,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: novel online and offline knee point detection algorithm
+W4281257578,10.1016/j.rser.2022.112474,2022,T5a,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: thermal runaway experiments on commercial EV battery modules
+W4328098813,10.1016/j.ijoes.2023.100111,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4399893636,10.3390/batteries10070217,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: fault diagnosis and isolation for cells in battery pack
+W4306403445,10.3390/batteries8100188,2022,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: evaluates aging cost of V0G versus V2G charging scenarios
+W4414602559,10.1038/s41598-025-17183-y,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4280583673,10.1016/j.geits.2022.100008,2022,T4,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Bayesian model migration for aging trajectory; C2: uncertainty of predicted aging trajectory quantified
+W4411098758,10.3390/batteries11060221,2025,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression with composite kernels for RUL
+W4394563985,10.1149/1945-7111/ad3beb,2024,T5b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4409852596,10.1016/j.jpowsour.2025.237167,2025,T3,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: proposes and validates dual-temperature accelerated aging test procedure
+W4205449545,10.1149/1945-7111/ac4b82,2022,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4386926034,10.1088/1361-6501/acfbef,2023,T2a,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: gamma stochastic process state-space model with particle filtering
+W4293704608,10.1109/tie.2022.3201347,2022,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4392297536,10.37965/jdmd.2024.500,2024,T4,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,0,0,0,0,0,0,C5: SOH modelling from operational sensor data of ship batteries
+W4390604320,10.1109/tim.2024.3350153,2024,T5b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2149394568,10.1109/tie.2010.2095398,2010,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: BMS architecture disconnecting redundant cells in battery pack
+W4417323368,10.1038/s41598-025-30602-4,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4313823974,10.3390/su15021120,2023,T5b,EXCLUDE,0,0,0,1,0,0,0,1,0,0,0,0,0,0,C1: self-learning Bayesian network for fault diagnosis; C5: verified with data from different vehicles
+W3124907031,10.1149/1945-7111/abdc71,2021,T2b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4400950482,10.3390/en17153631,2024,T7a,EXCLUDE,0,0,0,1,0,0,0,0,1,1,0,0,0,0,"C1: GAN-generated scenarios for wind, irradiance and load uncertainty; C6: hybrid battery energy storage system with three battery types; C7: MILP optimal sizing with ageing constraints, replacement deferral"
+W4406866547,10.3390/batteries11020049,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2768606939,10.1109/tte.2017.2776558,2017,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: particle filtering framework for end-of-life prediction; C2: standard deviation of EOL predictions reported
+W2910545060,10.1109/tpel.2019.2893622,2019,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: sensor fault diagnosis for series-connected battery pack cells
+W3127722565,10.3390/en14040829,2021,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4318499295,10.3390/batteries9020093,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: proposes ideal lifetime discharge rate
+W2795213590,10.3390/batteries4020016,2018,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: TR detection sensors tested in different sized battery setups
+W4406947303,10.1109/access.2025.3536166,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4378783286,10.1038/s41467-023-38895-7,2023,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401837570,10.1016/j.fuel.2024.132818,2024,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2805001701,10.3390/app8050821,2018,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401880018,10.1109/tim.2024.3450095,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4417506693,10.1016/j.geits.2025.100388,2025,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2906920201,10.1149/2.0241904jes,2019,T2b,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4214691593,10.1016/j.dib.2022.107995,2022,T3,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2127342270,10.1109/tim.2008.2005965,2008,T4,INCLUDE_CORE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Bayesian framework with relevance vector machines and particle filters; C2: remaining life predictions with uncertainty bounds
+W2895803696,10.1109/tia.2018.2877166,2018,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4364321722,10.1109/tte.2023.3265981,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: online knee onset identification method proposed
+W2907690495,10.1149/2.0231904jes,2019,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2007536021,10.1109/tim.2013.2276473,2013,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filter updates Verhulst predicting model
+W3152570798,10.1109/tte.2021.3074638,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: SOH prediction for lithium-ion battery packs; C9: cell difference model evaluates SOH inconsistencies among cells
+W4377115457,10.3390/batteries9050280,2023,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,"C1: prediction intervals quantify RUL uncertainty; C2: 95% prediction intervals of RUL on target batteries; C3 recoded 0 on 2026-09-27 (reviewer check): three RUL intervals contain the true value, no coverage rate"
+W4387587694,10.1109/tte.2023.3323976,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4407163766,10.1016/j.apenergy.2025.125314,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4200591102,10.1016/j.energy.2021.122879,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4223560524,10.3390/batteries8040034,2022,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,0,0,1,C6: thermal runaway detection in automotive-size modules and battery case; C11: warning before 5 min requirement across repeated test runs
+W4383824821,10.1039/d3ra02881j,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: TR tests on cell stacks and second-life modules
+W4400771631,10.1109/tie.2024.3406856,2024,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,0,0,0,0,0,0,C5: real BESS operation data used to validate method
+W4393034239,10.1080/15435075.2024.2332331,2024,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: actual vehicle data used for verification; C6: diagnoses and locates faulty battery units in vehicles
+W4389692507,10.1109/tpel.2023.3342412,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: EV battery module total and max/min cell voltages
+W4391400937,10.1149/1945-7111/ad2440,2024,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: single cells and packs monitored under abuse
+W4407742814,10.1016/j.est.2025.115869,2025,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: pouch cells cycled in parallel connection; C9: non-uniform current distribution causes uneven aging between cells
+W4384010720,10.3795/ksme-a.2023.47.7.595,2023,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2336392198,10.3390/batteries2020012,2016,T5a,EXCLUDE,1,0,0,0,0,0,0,0,0,0,1,0,0,0,C8: calendar aging effect on thermal safety in calorimeter
+W4322730890,10.1109/jas.2023.123099,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,"C6: pack voltage sequences analysed, faulty cell located"
+W2612210564,10.1016/j.jpowsour.2017.05.004,2017,T4,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,1,0,0,C1: Gaussian process regression handling uncertainty; C9: multi-output GPs exploit correlations between different cells
+W4392865038,10.3390/batteries10030106,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388553456,10.1016/j.apenergy.2023.122205,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4229368271,10.3390/ma15093331,2022,T2a,EXCLUDE,0,0,0,1,1,0,1,0,0,1,0,1,0,0,"C1: stochastic degradation model with Bayesian adaptive evolution; C2: reliability evaluation output from stochastic life model; C4: reliability evaluation describing life dispersion across multiple cells; C7: predictive maintenance implemented, costs reduced by 62.0% and 52.5%; C9: models dispersion of life among multiple cells"
+W4406793918,10.1109/tte.2025.3534146,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4225689609,10.1109/tte.2022.3160021,2022,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: probabilistic model developed for SOH estimation
+W4407572542,10.1038/s41467-025-56832-8,2025,T5b,INCLUDE_CORE,0,0,0,1,0,0,0,1,1,0,0,0,0,1,C1: framework designed to manage evolution of stochastic systems; C5: 18.2 million entries from 515 vehicles; C6: vehicle battery packs of varying structures; C11: true positive rate within false positive rate range 0 to 0.2
+W4385581624,10.1007/s42154-023-00226-3,2023,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4295845552,10.1002/er.8671,2022,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4319311313,10.1155/2023/8569161,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390639454,10.1007/s40747-023-01300-3,2024,T4,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2094999625,10.1002/aic.14760,2015,T4,EXCLUDE,1,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: multiscale Gaussian process regression for SOH
+W2033969310,10.1109/tie.2014.2336599,2014,T5b,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: multiple-model adaptive estimation generating fault probabilities
+W3094098122,10.1109/tpel.2020.3033297,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: multiple-output Gaussian process regression and particle filter
+W4365420662,10.1109/tte.2023.3266499,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression with Bayesian semiparametric transfer kernel
+W4225625535,10.1109/access.2022.3165639,2022,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: Kalman filter with Gaussian noise applied to capacity estimates
+W4398206336,10.3390/wevj15060222,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: MATLAB simulation of 4S3P lithium-ion battery pack
+W2903080041,10.1016/j.jenvman.2018.11.046,2018,T7a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: compares second-life lifespan and emissions across four stationary applications
+W4387449217,10.1109/tie.2023.3319717,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,1,C11: 92.50% fault detection rate for 50 mV minor faults
+W4382293446,10.3390/en16103993,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4390775514,10.1109/tia.2024.3351619,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: ELM ensemble aggregated by maximum probability density value
+W2062167409,10.1109/tii.2012.2222650,2012,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: probabilistic neural network used for SOH estimation
+W2088378662,10.1109/tim.2012.2215142,2012,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle-filtering prognosis with statistical characterization of regeneration
+W4280569965,10.1021/acsaem.2c00688,2022,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"C8: thermal runaway safety of cells aged by fast charging, lithium plating"
+W4316661202,10.1109/tte.2023.3237726,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4407319033,10.1016/j.etran.2025.100400,2025,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2464273419,10.1149/2.0411609jes,2016,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2969332118,10.1002/er.4820,2019,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle filtering combined with recurrent neural network
+W4320341290,10.1016/j.est.2022.106517,2023,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2512046032,10.3390/batteries2030028,2016,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,C9: thermodynamic and kinetic cell-to-cell variation within batch investigated
+W4409151447,10.1149/1945-7111/adc03c,2025,T6,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,1,0,1,0,0,C6: parallel-connected lithium-ion battery systems simulated; C7: optimized fast-charging profile avoiding lithium plating; C9: cell-to-cell variations drive system inhomogeneity
+W4319302816,10.1109/tec.2023.3242876,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W1673071435,10.1109/tim.2015.2444237,2015,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Bayesian-inference probabilistic indication with particle filtering; C2: offers failure probability for monitored batteries
+W2007655149,10.1177/0142331208092030,2009,T4,INCLUDE_SUPPORT,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: relevance vector machine within particle filter framework; C2: RUL estimates in form of probability density function
+W2981113727,10.1115/1.4045205,2019,T6,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: stack of five parallel-connected pouch cells tested; C9: nonuniform degradation and current distribution among stack cells
+W2599868532,10.1109/tii.2017.2684821,2017,T2a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: adaptive Wiener process degradation model
+W4327966876,10.3390/en16062837,2023,T7a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2029675786,10.1149/2.013302jes,2012,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3003403277,10.1016/j.est.2019.101077,2020,T3,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: holistic simulation of stationary battery energy storage systems
+W2413802951,10.1016/j.jpowsour.2016.05.068,2016,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: proposes state-of-safety definition beyond pass or fail criteria
+W3081277493,10.1002/batt.202000160,2020,T2b,INCLUDE_CORE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2959601325,10.3390/en12142727,2019,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: optimal fleet charging strategy minimizing battery aging cost
+W4412632946,10.1016/j.ijheatmasstransfer.2025.127536,2025,T5a,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4312446777,10.1109/tec.2022.3218344,2022,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4381232928,10.1109/tie.2023.3286005,2023,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W1981460882,10.3390/en7020520,2014,T2a,INCLUDE_CORE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Wiener process with measurement error; C2: exact closed-form RUL distribution
+W4318406341,10.1177/09576509231153907,2023,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: particle filter with uncertainty assessment; C2: EOL prediction with associated prediction uncertainty
+W4285212527,10.1109/tpel.2022.3173038,2022,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,1,"C5: operational data from electric vehicles in daily use; C6: cell/module data, identifies cell heading to thermal runaway; C11: reduced false diagnosis rate, vehicles with and without thermal runaway"
+W3213203807,10.1109/tte.2021.3128048,2021,T5b,EXCLUDE,0,0,0,0,0,0,0,1,1,0,0,0,0,0,C5: data from EVs that experienced fire incidents; C6: short-circuit detection for battery packs from cell voltages
+W4387587583,10.1109/tpel.2023.3323984,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4399290360,10.3390/su16114755,2024,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2887597614,10.1109/tvt.2018.2864688,2018,T4,EXCLUDE,1,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Monte Carlo simulation generates prediction uncertainties; C2: 95% confidence intervals of RUL predictions
+W4367663145,10.1109/tie.2023.3270526,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4205522416,10.1109/tim.2022.3142757,2022,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,"C1: particle filter added for uncertainty representation; C2: RUL prediction with uncertainty representation, not single-point"
+W4409157903,10.1016/j.est.2025.116379,2025,T7a,EXCLUDE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,C7: NPV evaluation and capacity optimization of second-life batteries
+W3211710092,10.1109/tpel.2021.3121701,2021,T5b,INCLUDE_SUPPORT,0,0,0,0,0,0,0,1,0,0,0,0,0,0,C5: validated by real electric vehicle data
+W4391918927,10.1016/j.jpowsour.2024.234159,2024,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4393378618,10.3390/en17071679,2024,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: dual particle filter handling nonlinear degradation uncertainty
+W2140313748,10.1109/tr.2014.2313801,2014,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: first-order reliability methods for RUL uncertainty quantification; C2: uncertainty of lithium-ion battery end-of-discharge prediction quantified
+W2161820804,10.1149/1.1787631,2004,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401116520,10.3390/batteries10080274,2024,T6,EXCLUDE,1,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: water-cooled stack of five parallel-connected cells; C9: middle and side cells degrade at different rates
+W4303943911,10.3390/batteries8100169,2022,T6,EXCLUDE,0,0,0,0,0,0,0,0,1,1,0,0,0,0,C6: bypass device attached to each cell in battery; C7: AI optimizer decides relaxation time insertion to extend lifetime
+W3088183650,10.1109/tvt.2020.3024019,2020,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: unscented particle filter and Gaussian process regression
+W4385480901,10.3390/batteries9080404,2023,T3,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4362676655,10.1016/j.ijoes.2023.100137,2023,T4,EXCLUDE,0,0,0,1,0,0,0,0,1,0,0,0,0,0,C1: Gaussian process regression SOH model; C6: SOH estimation models for cells and modules
+W4388835466,10.1016/j.egyai.2023.100321,2023,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2284542842,10.1016/j.est.2016.01.003,2016,T1,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,1,0,C10: examines sudden degradation near 80% SOH challenging lifetime extrapolations
+W2934791980,10.3390/ma12071054,2019,T6,INCLUDE_CORE,0,0,0,1,1,0,1,0,1,1,0,1,0,0,C1: Wiener process and copula degradation model; C2: pack reliability derived from degradation model; C4: reliability of four battery pack configurations; C6: lithium-ion battery packs and Tesla S battery system; C7: optimization method for battery pack design; C9: copula describes dependence among cell degradations
+W2316785399,10.1109/tcst.2016.2538200,2016,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4320912496,10.1016/j.apenergy.2023.120774,2023,T6,INCLUDE_CORE,0,0,0,0,0,0,0,0,1,1,0,1,0,0,"C6: 1 MWh grid battery system of 18,900 cells; C7: compares thermal management control strategies over 10 years; C9: cell-to-cell variability and degradation rate variation simulated"
+W4406177963,10.3390/pr13010158,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4412087658,10.3390/app15137555,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4399445992,10.1016/j.egyai.2024.100382,2024,T4,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4413368463,10.3389/felec.2025.1654344,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W2169769441,10.1149/2.0641506jes,2015,T2b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4388408483,10.1021/acsenergylett.3c01596,2023,T1,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4384038340,10.3390/en16145313,2023,T4,EXCLUDE,0,0,0,0,0,0,0,0,1,0,0,0,0,0,C6: testbed measuring SOC and SOH of battery packs
+W4404657817,10.1002/qre.3689,2024,T6,INCLUDE_CORE,0,0,0,1,1,0,1,0,1,1,0,0,0,0,C1: gamma process models component degradation; C2: system reliability evaluated against requirement; C4: system reliability of series-parallel battery pack; C6: series-parallel lithium-ion battery pack systems for EVs; C7: cost-optimal redundancy design under reliability requirement
+W4401205454,10.1016/j.jpowsour.2024.235147,2024,T5a,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W7140787619,10.3390/batteries12040115,2026,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4409644766,10.1016/j.ress.2025.111137,2025,T7a,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,1,0,1,0,0,"C1: Wiener process with partial observation, POMDP; C7: optimal condition-based maintenance replacement policy; C9: heterogeneous deterioration rates across spare unit population"
+W4394733689,10.1016/j.est.2024.111649,2024,T4,EXCLUDE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: Gaussian process regression with ARD kernel; C2: prediction results reported with low uncertainty
+W2047152377,10.1109/tsmc.2015.2389757,2015,T4,EXCLUDE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: relevance vector machine for RUL estimation
+W4413415845,10.1007/s10846-025-02274-9,2025,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4401923515,10.1039/d4ee03211j,2024,T1,EXCLUDE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W3012264837,10.1109/tie.2020.2973876,2020,T4,INCLUDE_CORE,0,0,0,1,1,0,0,0,0,0,0,0,0,0,C1: GPR submodel with uncertainty quantification; C2: capacity and RUL predictions with uncertainty quantification
+W3209489534,10.1109/tim.2021.3125108,2021,T4,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4415490664,10.1016/j.jpowsour.2025.238648,2025,T5b,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W4365140407,10.1016/j.est.2023.107069,2023,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"C9: statistical analysis of cell failure, worst- and best-cases"
+W4387846509,10.1038/s44172-023-00124-w,2023,T6,EXCLUDE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+W1989937845,10.1109/tie.2012.2224079,2012,T4,INCLUDE_SUPPORT,0,0,0,1,0,0,0,0,0,0,0,0,0,0,C1: particle-filtering prognosis with risk measures
+W4390886259,10.1149/1945-7111/ad1ecc,2024,T5a,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: thermal runaway propagation in a battery module; C9: propagation and SOC imbalance between cells
+W4366206180,10.23919/cjee.2023.000007,2023,T6,INCLUDE_SUPPORT,0,0,0,0,0,0,0,0,1,0,0,1,0,0,C6: energy-storage battery modules tested; C9: failure propagation time between adjacent cells
