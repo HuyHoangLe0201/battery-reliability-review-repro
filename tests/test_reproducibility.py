@@ -32,11 +32,22 @@ def test_figure6_and_arc_numbers():
 def test_figure12_coupled_pack_and_quadrature():
     m = f12.compute_all()
     assert m["max_gh_60_vs_120_diff"] < 1e-7
+    assert m["max_gh_partial_60_vs_100_diff"] < 1e-7
+    assert abs(m["three_way_excess_share_pct"] - 45.2) < 0.2
+    assert abs(m["peak_20x_exact_vs_ah"]["a_risk_20x"] - 8.884) < 0.01
+    assert abs(m["peak_20x_exact_vs_ah"]["a_h"] - 10.125) < 0.01
     assert abs(m["mixed_sign_sw12"]["+2.2,+2.2"] - 10.0468) < 0.01
     assert abs(m["mixed_sign_sw12"]["-0.8,+2.2"] - 0.858) < 0.005
     peak_row = [r for r in m["symmetric_table"] if r["sigma_w"] == 1.2 and r["beta_cc"] == 2.2][0]
     assert abs(peak_row["p_bc_given_h_pct"] - 46.08) < 0.1
     assert abs(peak_row["decomp"]["t_wpb"] - 4.12) < 0.05
+    pd_map = {r["rho"]: r for r in m["partial_dependence"]}
+    assert abs(pd_map[0.0]["a_risk"] - 0.999) < 0.005
+    assert abs(pd_map[0.5]["a_risk"] - 3.710) < 0.005
+    assert abs(pd_map[0.75]["a_risk"] - 6.419) < 0.005
+    assert abs(pd_map[1.0]["a_risk"] - 10.047) < 0.005
+    assert abs(pd_map[0.5]["p_bc_given_h_pct"] - 28.45) < 0.1
+    assert abs(pd_map[1.0]["p_bc_given_h_pct"] - 46.08) < 0.1
 
 
 def test_evidence_audit_and_fulltext_integrity():
@@ -51,6 +62,14 @@ def test_evidence_audit_and_fulltext_integrity():
     assert m["coreporting"]["C4_and_C5"] == 1
     assert m["coreporting"]["C6_and_C9"] == 47
     assert m["coreporting"]["C4_and_C6_and_C7"] == 7
+    assert abs(m["hypergeometric_null"]["C3_and_C5"]["expected"] - 0.20) <= 0.01
+    assert abs(m["hypergeometric_null"]["C3_and_C5"]["p_zero_pct"] - 81.6) < 0.2
+    assert abs(m["hypergeometric_null"]["C8_and_C11"]["expected"] - 0.33) <= 0.01
+    assert abs(m["hypergeometric_null"]["C8_and_C11"]["p_zero_pct"] - 71.7) < 0.2
+    assert abs(m["conditional_ratios"]["P_C7_given_C4_pct"] - 52.9) < 0.2
+    assert abs(m["conditional_ratios"]["P_C9_given_C6_pct"] - 35.9) < 0.2
+    assert abs(m["fulltext_validation"]["stratum_a_zero_pu_95"]["C3"]["p_upper_95_pct"] - 9.5) < 0.2
+    assert abs(m["fulltext_validation"]["stratum_a_zero_pu_95"]["C10"]["p_upper_95_pct"] - 9.2) < 0.2
 
     with (ROOT / "data" / "fulltext_validation_111.csv").open("r", encoding="utf-8") as f:
         ft = list(csv.DictReader(f))
