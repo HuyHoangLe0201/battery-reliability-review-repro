@@ -153,6 +153,7 @@ def compute_all():
             1 for r in ft_rows
             if r["theme"] in MODEL_THEMES and int(r["ab_C2"]) == 1 and int(r["ab_C3"]) == 0 and r["sample_id"] in c3a_ids
         ),
+        "p_upper_95_0_of_9_pct": round(100.0 * (1.0 - 0.05 ** (1.0 / 9)), 2),
     }
 
     ft_summary = {

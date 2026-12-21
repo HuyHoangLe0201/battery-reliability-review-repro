@@ -34,6 +34,12 @@ def test_figure6_and_arc_numbers():
     np280 = hq["nonparametric_280"]
     assert np280["survivors"] == 23 and np280["total"] == 24
     assert abs(np280["clopper_pearson_1sided_lo95_pct"] - 81.71) < 0.1
+    dp = {p["max_failures_c"]: p for p in m["demonstration_power_plans"]}
+    assert dp[0]["min_cells_n"] == 29 and abs(dp[0]["p_pass_r98_pct"] - 55.66) < 0.05
+    assert dp[1]["min_cells_n"] == 46 and abs(dp[1]["p_pass_r98_pct"] - 76.55) < 0.05
+    assert dp[2]["min_cells_n"] == 61 and abs(dp[2]["p_pass_r98_pct"] - 87.69) < 0.05
+    assert dp[3]["min_cells_n"] == 76 and abs(dp[3]["p_pass_r98_pct"] - 93.37) < 0.05
+    assert dp[4]["min_cells_n"] == 89 and abs(dp[4]["p_pass_r98_pct"] - 96.66) < 0.05
 
 
 def test_figure12_coupled_pack_and_quadrature():
@@ -60,6 +66,10 @@ def test_figure12_coupled_pack_and_quadrature():
     assert abs(pd_map[0.75]["third_order_excess_share_pct"] - 40.2) < 0.15
     assert abs(pd_map[0.9]["third_order_excess_share_pct"] - 43.6) < 0.15
     assert abs(pd_map[1.0]["third_order_excess_share_pct"] - 45.2) < 0.15
+    fi = m["first_initiation_termination"]
+    assert abs(fi["h_1x"]["a_first"] - 10.0447) < 0.002
+    assert abs(fi["h_20x"]["a_first"] - 8.8443) < 0.002
+    assert fi["max_gh_60_vs_120_diff"] < 1e-7
 
 
 def test_evidence_audit_and_fulltext_integrity():
@@ -104,6 +114,7 @@ def test_evidence_audit_and_fulltext_integrity():
     assert c3s["n_modeling_ab_c2_pos_total"] == 12
     assert c3s["n_modeling_ab_c2_pos_ab_c3_neg"] == 9
     assert c3s["hidden_c3a_in_9_modeling_ab_c2_pos_ab_c3_neg_pdfs"] == 0
+    assert abs(c3s["p_upper_95_0_of_9_pct"] - 28.31) < 0.05
     # Verify per-stratum confusion CSV sums to 111 per indicator and matches Stratum B hidden counts
     with (ROOT / "data" / "fulltext_confusion_by_stratum.csv").open("r", encoding="utf-8") as f:
         cf = list(csv.DictReader(f))

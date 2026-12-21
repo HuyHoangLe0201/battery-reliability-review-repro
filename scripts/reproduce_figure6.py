@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.optimize import brentq, minimize
 from scipy.special import gamma as gfn
-from scipy.stats import beta as beta_dist, gamma as gamma_dist, linregress, mannwhitneyu, norm, spearmanr, ttest_ind
+from scipy.stats import beta as beta_dist, binom, gamma as gamma_dist, linregress, mannwhitneyu, norm, spearmanr, ttest_ind
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -268,12 +268,26 @@ def compute_all():
     _, p_sev = run_pack_policy(b_hat, eta_yr, m_sev_det)
     _, p_cap = run_pack_policy(b_hat, eta_yr, m_sev_det, d=0.35)
 
+    # Exact binomial reliability demonstration power plans (R0=0.90, alpha=0.05, R_true=0.98)
+    demo_plans = []
+    for c_allow in range(5):
+        n_min = c_allow + 1
+        while float(binom.cdf(c_allow, n_min, 0.10)) > 0.05:
+            n_min += 1
+        demo_plans.append({
+            "max_failures_c": c_allow,
+            "min_cells_n": n_min,
+            "p_pass_r90_pct": round(100.0 * float(binom.cdf(c_allow, n_min, 0.10)), 2),
+            "p_pass_r98_pct": round(100.0 * float(binom.cdf(c_allow, n_min, 0.02)), 2),
+        })
+
     metrics = {
         "harris_beta": round(b_hat, 3),
         "harris_eta_cycles": round(e_hat, 1),
         "harris_b10_cycles": round(b10, 1),
         "harris_b10_lower95_1sided": round(b10_lo95, 1),
         "harris_qualification_6fits": disagreement,
+        "demonstration_power_plans": demo_plans,
         "first_cell_288_b10_cycles": round(b10_first_cell, 1),
         "arc_sei_mean_C": round(float(np.mean(sei)), 2),
         "arc_plat_mean_C": round(float(np.mean(plat)), 2),

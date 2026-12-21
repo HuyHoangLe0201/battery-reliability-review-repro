@@ -108,6 +108,30 @@ def eval_partial_dependence(rho, sw=1.2, bp=2.2, bb=2.2, n_gh=60, h_mult=1.0):
                 third_order_excess_share_pct=third_order_share)
 
 
+def eval_first_initiation_exit(sw=1.2, bp=2.2, bb=2.2, h_mult=1.0, n_gh=60):
+    """Alternative competing-exit sensitivity: pack exposure stops at first cell runaway."""
+    z, w = gh_rule(n_gh)
+    W = np.exp(sw * z - 0.5 * sw ** 2)
+    qp = matched_logit(bp, MU_P, z, w)
+    qb = matched_logit(bb, MU_B, z, w)
+    c = N_CELLS * H_CELL_0 * h_mult
+    p0_cont = float(1.0 - np.exp(-c * MU_P * MU_B))
+    p3_cont = float(np.dot(w, 1.0 - np.exp(-c * W * qp * qb)))
+    a_cont = p3_cont / p0_cont
+    p0_first = float(MU_P * MU_B * (1.0 - np.exp(-c)))
+    p3_first = float(np.dot(w, qp * qb * (1.0 - np.exp(-c * W))))
+    a_first = p3_first / p0_first
+    rel_diff_pct = 100.0 * (a_first - a_cont) / a_cont
+    return dict(
+        a_cont=round(a_cont, 4),
+        a_first=round(a_first, 4),
+        a_cont_exact=a_cont,
+        a_first_exact=a_first,
+        p_first_pct=round(100.0 * p3_first, 5),
+        rel_diff_pct=round(rel_diff_pct, 3),
+    )
+
+
 def compute_all():
     sym_table = []
     max_diff = 0.0
@@ -142,6 +166,14 @@ def compute_all():
     r20x = eval_partial_dependence(1.0, n_gh=60, h_mult=20.0)
     peak_d = eval_models(1.2, 2.2, 2.2)["decomp"]
     three_way_pct = round(100.0 * peak_d["t_wpb"] / (peak_d["sum"] - 1.0), 1)
+    fi_1x_60 = eval_first_initiation_exit(h_mult=1.0, n_gh=60)
+    fi_1x_120 = eval_first_initiation_exit(h_mult=1.0, n_gh=120)
+    fi_20x_60 = eval_first_initiation_exit(h_mult=20.0, n_gh=60)
+    fi_20x_120 = eval_first_initiation_exit(h_mult=20.0, n_gh=120)
+    fi_max_diff = max(
+        abs(fi_1x_60["a_first_exact"] - fi_1x_120["a_first_exact"]),
+        abs(fi_20x_60["a_first_exact"] - fi_20x_120["a_first_exact"]),
+    )
 
     metrics = {
         "p_m0": eval_models(0.8, 0.0)["p_m0"],
@@ -149,6 +181,11 @@ def compute_all():
         "max_gh_partial_60_vs_100_diff": max_pd_diff,
         "three_way_excess_share_pct": three_way_pct,
         "peak_20x_exact_vs_ah": {"a_risk_20x": round(r20x["a_risk"], 4), "a_h": round(r20x["a_h"], 4)},
+        "first_initiation_termination": {
+            "h_1x": {k: v for k, v in fi_1x_60.items() if not k.endswith("_exact")},
+            "h_20x": {k: v for k, v in fi_20x_60.items() if not k.endswith("_exact")},
+            "max_gh_60_vs_120_diff": fi_max_diff,
+        },
         "symmetric_table": sym_table,
         "mixed_sign_sw12": mixed,
         "partial_dependence": pd_table,
