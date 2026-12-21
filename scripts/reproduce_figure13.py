@@ -143,7 +143,13 @@ def compute_all():
             "hidden": sum(1 for r in ft_c3_rows if r["sample_id"] in c3b_ids and int(r["ab_C3"]) == 0),
             "sample_ids": sorted(r["sample_id"] for r in ft_c3_rows if r["sample_id"] in c3b_ids),
         },
-        "hidden_c3a_in_12_modeling_c2_pdfs": sum(
+        "n_modeling_ab_c2_pos_total": sum(
+            1 for r in ft_rows if r["theme"] in MODEL_THEMES and int(r["ab_C2"]) == 1
+        ),
+        "n_modeling_ab_c2_pos_ab_c3_neg": sum(
+            1 for r in ft_rows if r["theme"] in MODEL_THEMES and int(r["ab_C2"]) == 1 and int(r["ab_C3"]) == 0
+        ),
+        "hidden_c3a_in_9_modeling_ab_c2_pos_ab_c3_neg_pdfs": sum(
             1 for r in ft_rows
             if r["theme"] in MODEL_THEMES and int(r["ab_C2"]) == 1 and int(r["ab_C3"]) == 0 and r["sample_id"] in c3a_ids
         ),

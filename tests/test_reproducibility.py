@@ -101,7 +101,9 @@ def test_evidence_audit_and_fulltext_integrity():
     c3s = m["fulltext_validation"]["c3_subclassification"]
     assert c3s["c3a_direct_calibration"]["total"] == 3
     assert c3s["c3b_proper_score_or_ranking"]["total"] == 3
-    assert c3s["hidden_c3a_in_12_modeling_c2_pdfs"] == 0
+    assert c3s["n_modeling_ab_c2_pos_total"] == 12
+    assert c3s["n_modeling_ab_c2_pos_ab_c3_neg"] == 9
+    assert c3s["hidden_c3a_in_9_modeling_ab_c2_pos_ab_c3_neg_pdfs"] == 0
     # Verify per-stratum confusion CSV sums to 111 per indicator and matches Stratum B hidden counts
     with (ROOT / "data" / "fulltext_confusion_by_stratum.csv").open("r", encoding="utf-8") as f:
         cf = list(csv.DictReader(f))
