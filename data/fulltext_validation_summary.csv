@@ -1,12 +1,12 @@
-code,name,stratumA_n,stratumA_ab_pos,stratumA_ft_pos,stratumA_tp,stratumA_ab0_ft1,stratumA_ab0_n,stratumA_underreport_pct,stratumA_underreport_ci,stratumA_sens_pct,all57_ab_pos,all57_confirmed_ft,all57_ppv_pct,all57_ppv_ci,all57_ab0_ft1
-C1,Treats uncertainty,23,8,9,8,1,15,6.7,1.2-29.8,88.9,23,23,100.0,85.7-100.0,1
-C2,Probabilistic output,23,3,4,3,1,20,5.0,0.9-23.6,75.0,16,16,100.0,80.6-100.0,2
-C3,Calibration or coverage,23,0,0,0,0,23,0.0,0.0-14.3,,2,2,100.0,34.2-100.0,0
-C4,Population reliability,23,1,1,1,0,22,0.0,0.0-14.9,100.0,12,12,100.0,75.8-100.0,0
-C5,Field or operational data,23,3,3,3,0,20,0.0,0.0-16.1,100.0,8,8,100.0,67.6-100.0,0
-C6,"Module, pack, or system",23,8,9,8,1,15,6.7,1.2-29.8,88.9,21,21,100.0,84.5-100.0,2
-C7,Formulates/evaluates decision,23,2,2,2,0,21,0.0,0.0-15.5,100.0,7,7,100.0,64.6-100.0,0
-C8,Aging-safety link,23,0,0,0,0,23,0.0,0.0-14.3,,12,12,100.0,75.8-100.0,0
-C9,Variation or dependence,23,2,4,2,2,21,9.5,2.7-28.9,50.0,11,10,90.9,62.3-98.4,6
-C10,Failure/EoL criterion,23,0,0,0,0,23,0.0,0.0-14.3,,0,0,,,1
-C11,Barrier/detector metric,23,0,0,0,0,23,0.0,0.0-14.3,,11,10,90.9,62.3-98.4,0
+code,name,stratumA_n,stratumA_ab_pos,stratumA_ft_pos,stratumA_tp,stratumA_ab0_ft1,stratumA_ab0_n,stratumA_underreport_pct,stratumA_underreport_ci,stratumA_sens_pct,stratumC_n,stratumC_ab0_n,stratumC_ab0_ft1,stratumD_n,stratumD_ab_pos,stratumD_confirmed_ft,stratumD_ab0_ft1,all111_ab_pos,all111_confirmed_ft,all111_ppv_pct,all111_ppv_ci,all111_ab0_ft1
+C1,Treats uncertainty,31,10,12,10,2,21,9.5,2.7-28.9,83.3,4,3,0,42,14,14,0,40,40,100.0,91.2-100.0,2
+C2,Probabilistic output,31,5,7,5,2,26,7.7,2.1-24.1,71.4,4,3,0,42,7,7,5,26,26,100.0,87.1-100.0,8
+C3,Calibration or coverage,31,1,1,1,0,30,0.0,0.0-11.4,100.0,4,4,1,42,0,0,2,3,3,100.0,43.9-100.0,3
+C4,Population reliability,31,2,2,2,0,29,0.0,0.0-11.7,100.0,4,4,0,42,0,0,2,13,13,100.0,77.2-100.0,2
+C5,Field or operational data,31,4,4,4,0,27,0.0,0.0-12.5,100.0,4,4,0,42,6,5,0,15,14,93.3,70.2-98.8,0
+C6,"Module, pack, or system",31,11,12,11,1,20,5.0,0.9-23.6,91.7,4,4,0,42,9,9,5,33,33,100.0,89.6-100.0,7
+C7,Formulates/evaluates decision,31,4,4,4,0,27,0.0,0.0-12.5,100.0,4,4,0,42,10,10,1,19,19,100.0,83.2-100.0,1
+C8,Aging-safety link,31,1,1,1,0,30,0.0,0.0-11.4,100.0,4,4,0,42,0,0,0,13,13,100.0,77.2-100.0,0
+C9,Variation or dependence,31,4,7,4,3,27,11.1,3.9-28.1,57.1,4,4,0,42,11,10,5,24,22,91.7,74.2-97.7,12
+C10,Failure/EoL criterion,31,0,0,0,0,31,0.0,0.0-11.0,,4,3,0,42,5,5,0,6,6,100.0,61.0-100.0,1
+C11,Barrier/detector metric,31,0,0,0,0,31,0.0,0.0-11.0,,4,4,0,42,0,0,1,11,10,90.9,62.3-98.4,1

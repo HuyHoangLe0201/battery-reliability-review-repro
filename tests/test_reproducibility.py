@@ -52,8 +52,18 @@ def test_evidence_audit_and_fulltext_integrity():
     assert m["coreporting"]["C6_and_C9"] == 47
     assert m["coreporting"]["C4_and_C6_and_C7"] == 7
 
-    with (ROOT / "data" / "fulltext_validation_57.csv").open("r", encoding="utf-8") as f:
+    with (ROOT / "data" / "fulltext_validation_111.csv").open("r", encoding="utf-8") as f:
         ft = list(csv.DictReader(f))
-    assert len(ft) == 57
-    assert sum(1 for r in ft if r["stratum"] == "A") == 23
+    assert len(ft) == 111
+    assert len({r["openalex_id"] for r in ft}) == 111
+    assert sum(1 for r in ft if r["stratum"] == "A") == 31
     assert sum(1 for r in ft if r["stratum"] == "B") == 34
+    assert sum(1 for r in ft if r["stratum"] == "C") == 4
+    assert sum(1 for r in ft if r["stratum"] == "D_corpus") == 42
+    import json
+    for r in ft:
+        ev = json.loads(r["ft_evidence_json"])
+        for i in range(1, 12):
+            ck = f"C{i}"
+            if int(r[f"ft_{ck}"]) == 1:
+                assert str(ev.get(ck, "")).strip(), f"Missing quote for {r['sample_id']} {ck}"

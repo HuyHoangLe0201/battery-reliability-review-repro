@@ -62,12 +62,19 @@ def compute_all():
         "C2_and_C3_and_C5": inter("C2", "C3", "C5"),
     }
 
+    # Validate 111-paper stratified full-text audit
+    with (DATA / "fulltext_validation_111.csv").open("r", encoding="utf-8") as f:
+        ft_rows = list(csv.DictReader(f))
+    strata_counts = {s: sum(1 for r in ft_rows if r["stratum"] == s) for s in ("A", "B", "C", "D_corpus")}
+    ft_summary = {"n_total": len(ft_rows), "strata": strata_counts}
+
     metrics = {
         "n_original": n_orig,
         "n_modeling": n_mod,
         "c3_given_c2_mod": f"{sum(int(r['C3']) for r in c2_mod)}/{len(c2_mod)}",
         "marginals": marginals,
         "coreporting": coreport,
+        "fulltext_validation": ft_summary,
     }
     (OUT / "figure13_metrics.json").write_text(json.dumps(metrics, indent=2), encoding="utf-8")
 
